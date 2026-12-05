@@ -26,35 +26,33 @@
       "event": "Opady marznące",
       "level": "1",
       "n_areas": 249
+     },
+     "Sk20261205142237484": {
+      "first_seen": "2026-12-05T20:25:36.684Z",
+      "hash": "37358d7529896b7ca9b819488fa388bd3472ffd9f10d05872d756e959ffd26f3",
+      "key_hashes": {
+       "biuro": "f624642a0e44",
+       "id": "9df6a315bb0f",
+       "komentarz": "4a73b4378094",
+       "nazwa_zdarzenia": "e5d45733d3b1",
+       "obowiazuje_do": "46859add5998",
+       "obowiazuje_od": "8bbd5c04efb0",
+       "opublikowano": "7cac2e5b3959",
+       "prawdopodobienstwo": "c05204d076c5",
+       "stopien": "391552c099c1",
+       "teryt": "353d98a977c3",
+       "tresc": "1d57f2ef55e7"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": null,
+      "event": "Opady marznące",
+      "level": "1",
+      "n_areas": 13
      }
     },
     "gone": {
-     "Sk20261121083351420": {
-      "first_seen": "2026-11-21T11:46:26.210Z",
-      "hash": "acd6ad2811deee45fd2901bf841661b98f51b32b5401d6f763060a19059526c0",
-      "key_hashes": {
-       "biuro": "f624642a0e44",
-       "id": "945ad484e0f7",
-       "komentarz": "4a73b4378094",
-       "nazwa_zdarzenia": "28ffd1dda388",
-       "obowiazuje_do": "7d09a5ff2e33",
-       "obowiazuje_od": "92bf9ba16fc8",
-       "opublikowano": "ba0a407045df",
-       "prawdopodobienstwo": "05d16921ba94",
-       "stopien": "391552c099c1",
-       "teryt": "11bf796b8e68",
-       "tresc": "7cf20b9066fa"
-      },
-      "changes": 0,
-      "published": "2026-11-21T08:33:00.000Z",
-      "valid_to": "2026-11-21T14:00:00.000Z",
-      "msg_type": null,
-      "event": "Silny wiatr",
-      "level": "1",
-      "n_areas": 1,
-      "last_seen": "2026-11-21T11:46:26.210Z",
-      "gone_at": "2026-11-21T18:17:16.711Z"
-     },
      "Sk20261121110027236": {
       "first_seen": "2026-11-21T11:46:26.210Z",
       "hash": "1ef4d6fb66eda3d8575c77d9d19491e38431013578d1aebd3bc12d883032034e",
@@ -1148,9 +1146,9 @@
       "gone_at": "2026-12-05T12:03:37.309Z"
      }
     },
-    "last_poll_t": "2026-12-05T12:03:37.309Z"
+    "last_poll_t": "2026-12-05T20:25:36.684Z"
    },
-   "last_feed_hash": "064e78a63f9d62a68028830b747f9d19fd8f5b02dd49ae8d6dfa268c9ecdd715",
+   "last_feed_hash": "5d936364e42a3884887c0e67f9498f088b4b9a922f57ba2d938f7075079e0aac",
    "schema": {
     "hash": "cd6c64de970696386cb234bbe656f68ffff51cf749f7048d3e4566b5c08a7d43",
     "seen": {
@@ -1186,13 +1184,13 @@
      ]
     }
    },
-   "last_success": "2026-12-05T12:03:37.309Z",
+   "last_success": "2026-12-05T20:25:36.684Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-05",
    "last_fail_body_hash": null,
-   "n_items": 1,
+   "n_items": 2,
    "zero_since": null,
-   "last_snapshot_t": "2026-12-05T12:03:37.309Z"
+   "last_snapshot_t": "2026-12-05T20:25:36.684Z"
   },
   "imgw-hydro": {
    "ledger": {
@@ -2238,7 +2236,7 @@
       "gone_at": "2026-12-04T13:48:06.115Z"
      }
     },
-    "last_poll_t": "2026-12-05T12:03:40.203Z"
+    "last_poll_t": "2026-12-05T20:25:37.426Z"
    },
    "last_feed_hash": "926957534dbae3b22579b1edaac4e03b8f4f5ea9afc1fd0df1e6bb0f66e7cc85",
    "schema": {
@@ -2276,7 +2274,7 @@
      ]
     }
    },
-   "last_success": "2026-12-05T12:03:40.203Z",
+   "last_success": "2026-12-05T20:25:37.426Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-04",
    "last_fail_body_hash": null,
@@ -2289,7 +2287,7 @@
     "active": {
      "Sk20261205103906998": {
       "first_seen": "2026-12-05T12:03:40.448Z",
-      "hash": "c9b4aa63b3eb7fb30c2f526ea183b6654cb54d8d1cd5ddc037ac440628585ce0",
+      "hash": "edad1dd483e680136f28c22a8f7c4a97692d6e96b5199dd0a0580e89bbd41107",
       "key_hashes": {
        "Comments": "4a73b4378094",
        "Content": "6c8928526d52",
@@ -2306,55 +2304,53 @@
        "Probability": "f369cb89fc62",
        "Rcb": "5feceb66ffc8",
        "ReleaseDateTime": "c3d27612ccd3",
-       "SMS": "9dc974e4c0f2",
+       "SMS": "46332f3eb621",
        "ValidFrom": "37652da3d854",
        "ValidTo": "f94d95f9e4ff",
        "_teryt": "7f5de5d655fe"
       },
-      "changes": 0,
+      "changes": 1,
       "published": "2026-12-05T10:39:00.000Z",
       "valid_to": "2026-12-06T11:00:00.000Z",
       "msg_type": null,
       "event": "OM:Opady marznące",
       "level": "1",
       "n_areas": 249
+     },
+     "Sk20261205142237484": {
+      "first_seen": "2026-12-05T20:25:37.666Z",
+      "hash": "406d2d137aabf8ad26cab1131e76bd297f95c74ba433ab770755776aaaef6207",
+      "key_hashes": {
+       "Comments": "4a73b4378094",
+       "Content": "1d57f2ef55e7",
+       "EnComments": "45f1160f7272",
+       "EnContent": "bb11e2bc35f6",
+       "EnPhenomenonName": "ab9d554c87f8",
+       "Level": "391552c099c1",
+       "LxReleaseDateTime": "0e340167b08e",
+       "LxValidFrom": "ad16ee96afb5",
+       "LxValidTo": "60b22502a518",
+       "Name2": "f624642a0e44",
+       "PhenomenonCode": "a621218ecd2e",
+       "PhenomenonName": "e5d45733d3b1",
+       "Probability": "69f59c273b6e",
+       "Rcb": "5feceb66ffc8",
+       "ReleaseDateTime": "e6e1d0b6e7fa",
+       "SMS": "15aae5f704c1",
+       "ValidFrom": "353aae878d21",
+       "ValidTo": "c4f13f3fd107",
+       "_teryt": "353d98a977c3"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": null,
+      "event": "OM:Opady marznące",
+      "level": "1",
+      "n_areas": 13
      }
     },
     "gone": {
-     "Sk20261121083351420": {
-      "first_seen": "2026-11-21T11:46:27.634Z",
-      "hash": "21838568959fe2bc877a4cd9fe623fbb500646a5aab96691a44a18b17b921453",
-      "key_hashes": {
-       "Comments": "4a73b4378094",
-       "Content": "7cf20b9066fa",
-       "EnComments": "45f1160f7272",
-       "EnContent": "e9bfef280ff2",
-       "EnPhenomenonName": "31be5f4d7414",
-       "Level": "391552c099c1",
-       "LxReleaseDateTime": "c94d011ee978",
-       "LxValidFrom": "5139c00501c8",
-       "LxValidTo": "eda6895ce223",
-       "Name2": "f624642a0e44",
-       "PhenomenonCode": "d4bb165db73a",
-       "PhenomenonName": "28ffd1dda388",
-       "Probability": "ad48ff99415b",
-       "Rcb": "5feceb66ffc8",
-       "ReleaseDateTime": "7b8bc02ad0d5",
-       "SMS": "dbd004826956",
-       "ValidFrom": "b5bcaa21399e",
-       "ValidTo": "990fe4178497",
-       "_teryt": "11bf796b8e68"
-      },
-      "changes": 0,
-      "published": "2026-11-21T08:33:00.000Z",
-      "valid_to": "2026-11-21T14:00:00.000Z",
-      "msg_type": null,
-      "event": "SW:Silny wiatr",
-      "level": "1",
-      "n_areas": 1,
-      "last_seen": "2026-11-21T11:46:27.634Z",
-      "gone_at": "2026-11-21T18:17:18.438Z"
-     },
      "Sk20261121110027236": {
       "first_seen": "2026-11-21T11:46:27.634Z",
       "hash": "662204fd0aaba3fd66b1b306f03ce54374bb67cd3b8eedcfd51c2f71d33d5067",
@@ -3784,9 +3780,9 @@
       "gone_at": "2026-12-05T12:03:40.448Z"
      }
     },
-    "last_poll_t": "2026-12-05T12:03:40.448Z"
+    "last_poll_t": "2026-12-05T20:25:37.666Z"
    },
-   "last_feed_hash": "06c858e86c1de4f3a459a874de518f8dcb3532777a70ba591d041c96f47c86f6",
+   "last_feed_hash": "a74d09cb8481741930f36ebe34d974768fe1d2a112824ebed7721afce3f8c136",
    "schema": {
     "hash": "bb5b461dfb5ef0630ed9274378148858418949bf647e0a3216012db0f07ce8eb",
     "seen": {
@@ -3844,12 +3840,12 @@
      ]
     }
    },
-   "last_success": "2026-12-05T12:03:40.448Z",
+   "last_success": "2026-12-05T20:25:37.666Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-05",
    "last_fail_body_hash": null,
-   "last_snapshot_t": "2026-12-05T12:03:40.448Z",
-   "n_items": 1,
+   "last_snapshot_t": "2026-12-05T20:25:37.666Z",
+   "n_items": 2,
    "zero_since": null
   },
   "meteoalarm-json": {
@@ -16472,6 +16468,292 @@
       "changes": 0,
       "published": "2026-12-05T10:39:00.000Z",
       "valid_to": "2026-12-06T11:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL0801": {
+      "first_seen": "2026-12-05T20:25:39.033Z",
+      "hash": "a8804a362b2013bbb24afee61cf46d733d0bf0194f6441162184d0f31c5b1279",
+      "key_hashes": {
+       "identifier": "053e1eba83ed",
+       "incidents": "e177b5907768",
+       "info": "476536b9235c",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "0e340167b08e",
+       "status": "516a5bec7439",
+       "uuid": "96b3fc61125a"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL0805": {
+      "first_seen": "2026-12-05T20:25:39.033Z",
+      "hash": "160ec7d75f622a1ed84071d9bbb112e349748d0f90aee974681a0caf8bd7ad4d",
+      "key_hashes": {
+       "identifier": "ea14f7245187",
+       "incidents": "e177b5907768",
+       "info": "9712c8b7cb91",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "0e340167b08e",
+       "status": "516a5bec7439",
+       "uuid": "1a9b2cdc833e"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL0802": {
+      "first_seen": "2026-12-05T20:25:39.033Z",
+      "hash": "0d4639d94cd173837ddc9ccda049417aa9e935a4420acf45a18be70547a11105",
+      "key_hashes": {
+       "identifier": "6bd8f018463c",
+       "incidents": "e177b5907768",
+       "info": "fe8064e859f1",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "0e340167b08e",
+       "status": "516a5bec7439",
+       "uuid": "6c74920ecd8a"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL0808": {
+      "first_seen": "2026-12-05T20:25:39.033Z",
+      "hash": "d57570aee18936f2d7f09a5a875b8869d9719bf025564070963f05f718f38e7c",
+      "key_hashes": {
+       "identifier": "8af1099c3bc4",
+       "incidents": "e177b5907768",
+       "info": "a0a48d45419f",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "0e340167b08e",
+       "status": "516a5bec7439",
+       "uuid": "dc86a1e1300a"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL0803": {
+      "first_seen": "2026-12-05T20:25:39.033Z",
+      "hash": "ecbc48ee37be30a4496be850fcd655e7e4b21571a4c441349afa184084cae141",
+      "key_hashes": {
+       "identifier": "c42f30112066",
+       "incidents": "e177b5907768",
+       "info": "9eca82780464",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "0e340167b08e",
+       "status": "516a5bec7439",
+       "uuid": "c9d386148c65"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL0807": {
+      "first_seen": "2026-12-05T20:25:39.033Z",
+      "hash": "6b04f1d25a6c4976d54a48d37ef52347d890a862eeae814f1c65dc9cdd87a968",
+      "key_hashes": {
+       "identifier": "0eb832cb53a8",
+       "incidents": "e177b5907768",
+       "info": "1636b3d83aee",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "0e340167b08e",
+       "status": "516a5bec7439",
+       "uuid": "650d6bf65e71"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL0861": {
+      "first_seen": "2026-12-05T20:25:39.033Z",
+      "hash": "af8d4041211a86f1af863e0570c85715eb8071ae773190722b7c0557214421fd",
+      "key_hashes": {
+       "identifier": "0f519a5a3115",
+       "incidents": "e177b5907768",
+       "info": "865b6943bdbe",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "0e340167b08e",
+       "status": "516a5bec7439",
+       "uuid": "d59020f2935d"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL3206": {
+      "first_seen": "2026-12-05T20:25:39.033Z",
+      "hash": "2fa96bd5e43238021bf4be664c4832bb2854cb2b68cd6cf26d71c76808867f71",
+      "key_hashes": {
+       "identifier": "705c117bbfba",
+       "incidents": "e177b5907768",
+       "info": "09e4bd77b71e",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "0e340167b08e",
+       "status": "516a5bec7439",
+       "uuid": "f442edab9eec"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL0811": {
+      "first_seen": "2026-12-05T20:25:39.033Z",
+      "hash": "2ae6c6cf28ebe380161b1273a7d7004e686ca0288ed9d5c88ed874d139931c3f",
+      "key_hashes": {
+       "identifier": "bc5ef6c872df",
+       "incidents": "e177b5907768",
+       "info": "36aeb88e6ccb",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "0e340167b08e",
+       "status": "516a5bec7439",
+       "uuid": "57f2c3fa64d6"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL3211": {
+      "first_seen": "2026-12-05T20:25:39.033Z",
+      "hash": "d2891f255f57bde66870f2cd3c9f85dd124e00b5370c2359cfa426e60bce37eb",
+      "key_hashes": {
+       "identifier": "d3e5c8aadac9",
+       "incidents": "e177b5907768",
+       "info": "a604e5f8bb86",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "0e340167b08e",
+       "status": "516a5bec7439",
+       "uuid": "c8e7479b0621"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL3210": {
+      "first_seen": "2026-12-05T20:25:39.033Z",
+      "hash": "48cf89e121a0dd4d0276163fce20dfe8cf254ee4c5521bd439f0678fc3bc4566",
+      "key_hashes": {
+       "identifier": "57e9ca2977ac",
+       "incidents": "e177b5907768",
+       "info": "141f92213869",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "0e340167b08e",
+       "status": "516a5bec7439",
+       "uuid": "8e64ee7e2588"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL3212": {
+      "first_seen": "2026-12-05T20:25:39.033Z",
+      "hash": "da270b0f19a1ec589746dfbe3341c35fe2f29d1bca7d71f58e1903e2e8c2aaa0",
+      "key_hashes": {
+       "identifier": "45b4e485e0f0",
+       "incidents": "e177b5907768",
+       "info": "8ba4a1aa8816",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "0e340167b08e",
+       "status": "516a5bec7439",
+       "uuid": "c7477691f184"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL3262": {
+      "first_seen": "2026-12-05T20:25:39.033Z",
+      "hash": "3c17c030a7c38d7654357d54a15613ba0f2c1e23f9f91dcdf102976c941fdba1",
+      "key_hashes": {
+       "identifier": "c6c202ba84e6",
+       "incidents": "e177b5907768",
+       "info": "88eed8db6164",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "0e340167b08e",
+       "status": "516a5bec7439",
+       "uuid": "558ac3ef167e"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
       "msg_type": "Alert",
       "event": "Yellow snow-ice warning",
       "level": "2; yellow; Moderate",
@@ -47957,9 +48239,9 @@
       "gone_at": "2026-12-05T12:03:40.964Z"
      }
     },
-    "last_poll_t": "2026-12-05T12:03:40.964Z"
+    "last_poll_t": "2026-12-05T20:25:39.033Z"
    },
-   "last_feed_hash": "a0b2e009f4ad54f9c1d00794e16f910d7b2b4f7287607312bddc0c93045cd56a",
+   "last_feed_hash": "b6f3f25174e339f301b8122e941e8679ae71e5c5edbeabc135f1096e9cb0f9a2",
    "schema": {
     "hash": "30af7b8008a1f6d76138d3a627845612cbfe8104a6140d88eecc8b1181decf2b",
     "seen": {
@@ -48043,13 +48325,13 @@
      ]
     }
    },
-   "last_success": "2026-12-05T12:03:40.964Z",
+   "last_success": "2026-12-05T20:25:39.033Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-05",
    "last_fail_body_hash": null,
-   "n_items": 571,
+   "n_items": 584,
    "zero_since": null,
-   "last_snapshot_t": "2026-12-05T12:03:40.964Z"
+   "last_snapshot_t": "2026-12-05T20:25:39.033Z"
   },
   "meteoalarm-atom": {
    "ledger": {
@@ -62449,6 +62731,422 @@
       "changes": 0,
       "published": "2026-12-05T10:39:00.000Z",
       "valid_to": "2026-12-06T11:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL3262": {
+      "first_seen": "2026-12-05T20:25:42.612Z",
+      "hash": "3a87f6495aae434beac087499bb9ff914cbc0d625172f56aa304f24cad4086d4",
+      "key_hashes": {
+       "areaDesc": "3ae421d3f99d",
+       "cap_link": "18e1ce2bf154",
+       "certainty": "a93a3a106e9b",
+       "effective": "56d9ea9aa1cf",
+       "entry_xml_hash": "b560135267c8",
+       "event": "6ad0f8e3ad7c",
+       "expires": "7dbbd75af792",
+       "geocodes": "7cf345e530a8",
+       "identifier": "c6c202ba84e6",
+       "message_type": "e177b5907768",
+       "onset": "e7720e2e76ae",
+       "published": "b5b28d8cfcf8",
+       "scope": "ff2e96a9a685",
+       "sent": "56d9ea9aa1cf",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "e732ef84e3ea",
+       "updated": "b5b28d8cfcf8",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL3212": {
+      "first_seen": "2026-12-05T20:25:42.612Z",
+      "hash": "e591a92df7c0ea8090e687db6b16d39f388bb2a5eaec610554e1971679ba5e7f",
+      "key_hashes": {
+       "areaDesc": "bbc2d2a7c587",
+       "cap_link": "71a9191bb4cf",
+       "certainty": "a93a3a106e9b",
+       "effective": "56d9ea9aa1cf",
+       "entry_xml_hash": "a12c0241ae45",
+       "event": "6ad0f8e3ad7c",
+       "expires": "7dbbd75af792",
+       "geocodes": "8802a900b4f4",
+       "identifier": "45b4e485e0f0",
+       "message_type": "e177b5907768",
+       "onset": "e7720e2e76ae",
+       "published": "b5b28d8cfcf8",
+       "scope": "ff2e96a9a685",
+       "sent": "56d9ea9aa1cf",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "8b82131d81d1",
+       "updated": "b5b28d8cfcf8",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL3210": {
+      "first_seen": "2026-12-05T20:25:42.612Z",
+      "hash": "f1b0bd99c458d48275113c87b81b7398ba8578af676314613c6b62bda35885e9",
+      "key_hashes": {
+       "areaDesc": "fdd70b076b93",
+       "cap_link": "548b2d3b1c25",
+       "certainty": "a93a3a106e9b",
+       "effective": "56d9ea9aa1cf",
+       "entry_xml_hash": "11047ff02d5b",
+       "event": "6ad0f8e3ad7c",
+       "expires": "7dbbd75af792",
+       "geocodes": "873932d04450",
+       "identifier": "57e9ca2977ac",
+       "message_type": "e177b5907768",
+       "onset": "e7720e2e76ae",
+       "published": "b5b28d8cfcf8",
+       "scope": "ff2e96a9a685",
+       "sent": "56d9ea9aa1cf",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "117c83112742",
+       "updated": "b5b28d8cfcf8",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL3211": {
+      "first_seen": "2026-12-05T20:25:42.612Z",
+      "hash": "203d245068a03b4613b0e9363dd4c875ebeeca7f3dc9ad39aa67e8d1ef214060",
+      "key_hashes": {
+       "areaDesc": "6c4e2326fc32",
+       "cap_link": "c61a973cbe41",
+       "certainty": "a93a3a106e9b",
+       "effective": "56d9ea9aa1cf",
+       "entry_xml_hash": "d600fec08086",
+       "event": "6ad0f8e3ad7c",
+       "expires": "7dbbd75af792",
+       "geocodes": "3c402831368a",
+       "identifier": "d3e5c8aadac9",
+       "message_type": "e177b5907768",
+       "onset": "e7720e2e76ae",
+       "published": "b5b28d8cfcf8",
+       "scope": "ff2e96a9a685",
+       "sent": "56d9ea9aa1cf",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "5584dfe5afe9",
+       "updated": "b5b28d8cfcf8",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL0811": {
+      "first_seen": "2026-12-05T20:25:42.612Z",
+      "hash": "41ea7706c62b40fb3cfa6ebdf15e0240c7b99cbb474f53dede29328de7852b55",
+      "key_hashes": {
+       "areaDesc": "b0c1a9362fad",
+       "cap_link": "497da19d8b2b",
+       "certainty": "a93a3a106e9b",
+       "effective": "56d9ea9aa1cf",
+       "entry_xml_hash": "c6f07d88dc2c",
+       "event": "6ad0f8e3ad7c",
+       "expires": "7dbbd75af792",
+       "geocodes": "ddd997f00094",
+       "identifier": "bc5ef6c872df",
+       "message_type": "e177b5907768",
+       "onset": "e7720e2e76ae",
+       "published": "b5b28d8cfcf8",
+       "scope": "ff2e96a9a685",
+       "sent": "56d9ea9aa1cf",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "9be14c7eedbd",
+       "updated": "b5b28d8cfcf8",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL3206": {
+      "first_seen": "2026-12-05T20:25:42.612Z",
+      "hash": "fe75546d78e42bf4ceee029afa9eeb8c8c10148d585237ec196914f17c4892eb",
+      "key_hashes": {
+       "areaDesc": "d16065e73a02",
+       "cap_link": "200e3259ab5b",
+       "certainty": "a93a3a106e9b",
+       "effective": "56d9ea9aa1cf",
+       "entry_xml_hash": "85fa7a7df4e6",
+       "event": "6ad0f8e3ad7c",
+       "expires": "7dbbd75af792",
+       "geocodes": "6b029a67ff47",
+       "identifier": "705c117bbfba",
+       "message_type": "e177b5907768",
+       "onset": "e7720e2e76ae",
+       "published": "b5b28d8cfcf8",
+       "scope": "ff2e96a9a685",
+       "sent": "56d9ea9aa1cf",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "05a632b22e00",
+       "updated": "b5b28d8cfcf8",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL0861": {
+      "first_seen": "2026-12-05T20:25:42.612Z",
+      "hash": "b769fbcb04feab36dd7fa6a6389520e936031109e5b8db314b2be1a8e3f46adc",
+      "key_hashes": {
+       "areaDesc": "62a9d1aa8cad",
+       "cap_link": "6a0882da600a",
+       "certainty": "a93a3a106e9b",
+       "effective": "56d9ea9aa1cf",
+       "entry_xml_hash": "7e68285e8b71",
+       "event": "6ad0f8e3ad7c",
+       "expires": "7dbbd75af792",
+       "geocodes": "8de3c2a07bbb",
+       "identifier": "0f519a5a3115",
+       "message_type": "e177b5907768",
+       "onset": "e7720e2e76ae",
+       "published": "b5b28d8cfcf8",
+       "scope": "ff2e96a9a685",
+       "sent": "56d9ea9aa1cf",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "db0cfd7d3535",
+       "updated": "b5b28d8cfcf8",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL0807": {
+      "first_seen": "2026-12-05T20:25:42.612Z",
+      "hash": "88c2a3b65dc8ba2d222d1be364de99c773969286e60bd62d99ef95d626153339",
+      "key_hashes": {
+       "areaDesc": "d87bc9143157",
+       "cap_link": "83398863b187",
+       "certainty": "a93a3a106e9b",
+       "effective": "56d9ea9aa1cf",
+       "entry_xml_hash": "7a641274842b",
+       "event": "6ad0f8e3ad7c",
+       "expires": "7dbbd75af792",
+       "geocodes": "a27664229f97",
+       "identifier": "0eb832cb53a8",
+       "message_type": "e177b5907768",
+       "onset": "e7720e2e76ae",
+       "published": "b5b28d8cfcf8",
+       "scope": "ff2e96a9a685",
+       "sent": "56d9ea9aa1cf",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "e01890fdd8cf",
+       "updated": "b5b28d8cfcf8",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL0803": {
+      "first_seen": "2026-12-05T20:25:42.612Z",
+      "hash": "9c3e3494ccc18f048e4c0cea9da07f10624af75479b0b4c148afee72513e7605",
+      "key_hashes": {
+       "areaDesc": "fdb7e1c1d550",
+       "cap_link": "cbe5f6c9ec01",
+       "certainty": "a93a3a106e9b",
+       "effective": "56d9ea9aa1cf",
+       "entry_xml_hash": "56c408404334",
+       "event": "6ad0f8e3ad7c",
+       "expires": "7dbbd75af792",
+       "geocodes": "24a3a08cb1b7",
+       "identifier": "c42f30112066",
+       "message_type": "e177b5907768",
+       "onset": "e7720e2e76ae",
+       "published": "b5b28d8cfcf8",
+       "scope": "ff2e96a9a685",
+       "sent": "56d9ea9aa1cf",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "ceb64371e18c",
+       "updated": "b5b28d8cfcf8",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL0808": {
+      "first_seen": "2026-12-05T20:25:42.612Z",
+      "hash": "520b7659b645ab78f30b5d735e25d07d9786c1dfffdc36f8bfdd443e604c836a",
+      "key_hashes": {
+       "areaDesc": "dd9146633239",
+       "cap_link": "65906c9c8e7c",
+       "certainty": "a93a3a106e9b",
+       "effective": "56d9ea9aa1cf",
+       "entry_xml_hash": "9feae50f8d5c",
+       "event": "6ad0f8e3ad7c",
+       "expires": "7dbbd75af792",
+       "geocodes": "b65c4757cecf",
+       "identifier": "8af1099c3bc4",
+       "message_type": "e177b5907768",
+       "onset": "e7720e2e76ae",
+       "published": "b5b28d8cfcf8",
+       "scope": "ff2e96a9a685",
+       "sent": "56d9ea9aa1cf",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "65a0624b512a",
+       "updated": "b5b28d8cfcf8",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL0802": {
+      "first_seen": "2026-12-05T20:25:42.612Z",
+      "hash": "43ac19da407dbd470447c576e81964ecd3452f2850cd0726aec1c983c185228b",
+      "key_hashes": {
+       "areaDesc": "94d34fc0abfd",
+       "cap_link": "268f52e7a5bc",
+       "certainty": "a93a3a106e9b",
+       "effective": "56d9ea9aa1cf",
+       "entry_xml_hash": "6b172d7a6dc4",
+       "event": "6ad0f8e3ad7c",
+       "expires": "7dbbd75af792",
+       "geocodes": "99a7287b0b94",
+       "identifier": "6bd8f018463c",
+       "message_type": "e177b5907768",
+       "onset": "e7720e2e76ae",
+       "published": "b5b28d8cfcf8",
+       "scope": "ff2e96a9a685",
+       "sent": "56d9ea9aa1cf",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "58161404abc3",
+       "updated": "b5b28d8cfcf8",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL0805": {
+      "first_seen": "2026-12-05T20:25:42.612Z",
+      "hash": "c1a27eea9d0341a1027bcf75a64dd998a2ba8cdb3df64e0d38683e7959151ba5",
+      "key_hashes": {
+       "areaDesc": "a90aaae8250e",
+       "cap_link": "ea0f2c8b8488",
+       "certainty": "a93a3a106e9b",
+       "effective": "56d9ea9aa1cf",
+       "entry_xml_hash": "0d09f55d3a78",
+       "event": "6ad0f8e3ad7c",
+       "expires": "7dbbd75af792",
+       "geocodes": "fd98e5bb357b",
+       "identifier": "ea14f7245187",
+       "message_type": "e177b5907768",
+       "onset": "e7720e2e76ae",
+       "published": "b5b28d8cfcf8",
+       "scope": "ff2e96a9a685",
+       "sent": "56d9ea9aa1cf",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "c8bdba737156",
+       "updated": "b5b28d8cfcf8",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow snow-ice warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261205142237484.PL0801": {
+      "first_seen": "2026-12-05T20:25:42.612Z",
+      "hash": "04c3ab4a82ffa88a8b30f0e4f211067633157fabe5d850705ff609f17cc508bb",
+      "key_hashes": {
+       "areaDesc": "d26b6db5b63c",
+       "cap_link": "a225a48fe23f",
+       "certainty": "a93a3a106e9b",
+       "effective": "56d9ea9aa1cf",
+       "entry_xml_hash": "24f3a7dafe42",
+       "event": "6ad0f8e3ad7c",
+       "expires": "7dbbd75af792",
+       "geocodes": "d77fee35e74e",
+       "identifier": "053e1eba83ed",
+       "message_type": "e177b5907768",
+       "onset": "e7720e2e76ae",
+       "published": "b5b28d8cfcf8",
+       "scope": "ff2e96a9a685",
+       "sent": "56d9ea9aa1cf",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "11e2addd9ed4",
+       "updated": "b5b28d8cfcf8",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-05T14:22:00.000Z",
+      "valid_to": "2026-12-06T07:00:00.000Z",
       "msg_type": "Alert",
       "event": "Yellow snow-ice warning",
       "level": null,
@@ -107711,9 +108409,9 @@
       "gone_at": "2026-12-05T12:03:45.010Z"
      }
     },
-    "last_poll_t": "2026-12-05T12:03:45.010Z"
+    "last_poll_t": "2026-12-05T20:25:42.612Z"
    },
-   "last_feed_hash": "39d5f69e585f064b2e3339ba33d2459a612b5ba26bfa61a86a712bc3cad6e742",
+   "last_feed_hash": "161aeac8937f6c2340daf8d11b783d50276a537fee506ac98e493108aead4ae6",
    "schema": {
     "hash": "b016417e7714dec7d2424de8362607abe242fa37e56cd0238a67ef494b2559da",
     "seen": {
@@ -107793,13 +108491,13 @@
      ]
     }
    },
-   "last_success": "2026-12-05T12:03:45.010Z",
+   "last_success": "2026-12-05T20:25:42.612Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-05",
    "last_fail_body_hash": null,
-   "n_items": 450,
+   "n_items": 463,
    "zero_since": null,
-   "last_snapshot_t": "2026-12-05T12:03:45.010Z"
+   "last_snapshot_t": "2026-12-05T20:25:42.612Z"
   }
  }
 }
