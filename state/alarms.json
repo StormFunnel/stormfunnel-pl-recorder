@@ -1,8 +1,1 @@
-{
- "meteoalarm-atom:stale": {
-  "first_failed_at": "2026-12-13T00:40:00.351Z",
-  "last_notified_at": "2026-12-13T00:40:00.351Z",
-  "notified": 1,
-  "message": "meteoalarm-atom: last successful poll 15.9h ago (2026-12-12T08:44:45.343Z), 1 consecutive failures"
- }
-}
+{}
