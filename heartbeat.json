@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-14T22:15:25.674Z",
+ "updated": "2026-12-15T16:04:34.133Z",
  "sources": {
   "imgw-meteo": {
-   "last_success": "2026-12-14T22:15:25.674Z",
+   "last_success": "2026-12-15T16:04:34.134Z",
    "consecutive_failures": 0,
-   "active_ids": 5,
-   "n_items": 5,
+   "active_ids": 6,
+   "n_items": 6,
    "zero_since": null,
    "schema_hash": "cd6c64de970696386cb234bbe656f68ffff51cf749f7048d3e4566b5c08a7d43"
   },
   "imgw-hydro": {
-   "last_success": "2026-12-14T22:15:26.583Z",
+   "last_success": "2026-12-15T16:04:34.893Z",
    "consecutive_failures": 0,
-   "active_ids": 24,
-   "n_items": 24,
+   "active_ids": 23,
+   "n_items": 23,
    "zero_since": null,
    "schema_hash": "815e7689dc98ae139e3b7fdcbe97d9bbe6e452d4b3e0fa76aec400808e79b532"
   },
   "imgw-osmet": {
-   "last_success": "2026-12-14T22:15:26.806Z",
+   "last_success": "2026-12-15T16:04:35.106Z",
    "consecutive_failures": 0,
-   "active_ids": 5,
-   "n_items": 5,
+   "active_ids": 6,
+   "n_items": 6,
    "zero_since": null,
    "schema_hash": "bb5b461dfb5ef0630ed9274378148858418949bf647e0a3216012db0f07ce8eb"
   },
   "meteoalarm-json": {
-   "last_success": "2026-12-14T22:15:27.548Z",
+   "last_success": "2026-12-15T16:04:35.556Z",
    "consecutive_failures": 0,
-   "active_ids": 1171,
-   "n_items": 1171,
+   "active_ids": 1127,
+   "n_items": 1127,
    "zero_since": null,
    "schema_hash": "30af7b8008a1f6d76138d3a627845612cbfe8104a6140d88eecc8b1181decf2b"
   },
   "meteoalarm-atom": {
-   "last_success": "2026-12-14T22:15:33.491Z",
+   "last_success": "2026-12-15T16:04:41.335Z",
    "consecutive_failures": 0,
-   "active_ids": 459,
-   "n_items": 459,
+   "active_ids": 434,
+   "n_items": 434,
    "zero_since": null,
    "schema_hash": "b016417e7714dec7d2424de8362607abe242fa37e56cd0238a67ef494b2559da"
   }
