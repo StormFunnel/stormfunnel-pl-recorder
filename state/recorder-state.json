@@ -2069,7 +2069,7 @@
     }
    },
    "last_success": "2026-12-20T22:34:46.741Z",
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "last_snapshot_day": "2026-12-20",
    "last_fail_body_hash": "571a53e5e9a7a43042d47000b531fed3f9d580d3ece5183a038fd7af8088de8b",
    "n_items": 2,
@@ -2916,7 +2916,7 @@
       "gone_at": "2026-12-20T14:54:34.086Z"
      }
     },
-    "last_poll_t": "2026-12-21T01:32:59.925Z"
+    "last_poll_t": "2026-12-21T07:54:13.505Z"
    },
    "last_feed_hash": "43b83c51827601ab8d53440b3830000f36de796917864af115678b702a38a020",
    "schema": {
@@ -2954,7 +2954,7 @@
      ]
     }
    },
-   "last_success": "2026-12-21T01:32:59.925Z",
+   "last_success": "2026-12-21T07:54:13.505Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-20",
    "last_fail_body_hash": null,
@@ -5619,7 +5619,7 @@
       "gone_at": "2026-12-21T01:33:00.180Z"
      }
     },
-    "last_poll_t": "2026-12-21T01:33:00.180Z"
+    "last_poll_t": "2026-12-21T07:54:13.818Z"
    },
    "last_feed_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
    "schema": {
@@ -5679,7 +5679,7 @@
      ]
     }
    },
-   "last_success": "2026-12-21T01:33:00.180Z",
+   "last_success": "2026-12-21T07:54:13.818Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-21",
    "last_fail_body_hash": null,
@@ -11012,6 +11012,72 @@
       "changes": 0,
       "published": "2026-12-20T12:56:39.000Z",
       "valid_to": "2026-12-20T19:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Orange Fog warning",
+      "level": "3; orange; Severe",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.261221042810.PL803_01781": {
+      "first_seen": "2026-12-21T07:54:17.488Z",
+      "hash": "c8318d4ce75f006a0a2259168e0d3b4fa7f4e90477654a3cdd0b9a7f5afb7285",
+      "key_hashes": {
+       "identifier": "b5fe07036dac",
+       "incidents": "e177b5907768",
+       "info": "b12752f1ca12",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "247e4eb971d3",
+       "status": "516a5bec7439",
+       "uuid": "32c77d90295d"
+      },
+      "changes": 0,
+      "published": "2026-12-21T04:28:10.000Z",
+      "valid_to": "2026-12-21T11:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Orange Fog warning",
+      "level": "3; orange; Severe",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.261221043020.PL804_01731": {
+      "first_seen": "2026-12-21T07:54:17.488Z",
+      "hash": "c71d2b9999b99f5e5d212335d518f21b35aee38a9318280de70ecdb145102872",
+      "key_hashes": {
+       "identifier": "c32a68c6ab58",
+       "incidents": "e177b5907768",
+       "info": "59853f9052e7",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "6eb6be11f39c",
+       "status": "516a5bec7439",
+       "uuid": "a0910e4ac1f2"
+      },
+      "changes": 0,
+      "published": "2026-12-21T04:30:20.000Z",
+      "valid_to": "2026-12-21T11:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Orange Fog warning",
+      "level": "3; orange; Severe",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.261221043218.PL805_01431": {
+      "first_seen": "2026-12-21T07:54:17.488Z",
+      "hash": "68dd55cc23edf6262e3d64d7d9cb8dd0a5e612aa873b3b5417f8fb6c453f4e6d",
+      "key_hashes": {
+       "identifier": "5ff63db9a81d",
+       "incidents": "e177b5907768",
+       "info": "67e736ea4b44",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "79eb0dcc3a44",
+       "status": "516a5bec7439",
+       "uuid": "e2a02c77ee95"
+      },
+      "changes": 0,
+      "published": "2026-12-21T04:32:18.000Z",
+      "valid_to": "2026-12-21T11:00:00.000Z",
       "msg_type": "Alert",
       "event": "Orange Fog warning",
       "level": "3; orange; Severe",
@@ -92139,9 +92205,9 @@
       "gone_at": "2026-12-21T01:33:00.720Z"
      }
     },
-    "last_poll_t": "2026-12-21T01:33:00.720Z"
+    "last_poll_t": "2026-12-21T07:54:17.488Z"
    },
-   "last_feed_hash": "826cc707dc95a6c6a5ab4aca696c6937049d72d97a24d0c7674b7e2fb81261d5",
+   "last_feed_hash": "2c7c317dee5101e152c37631ad7628acd9096ec74d31597abda0743bda0865e4",
    "schema": {
     "hash": "30af7b8008a1f6d76138d3a627845612cbfe8104a6140d88eecc8b1181decf2b",
     "seen": {
@@ -92225,13 +92291,13 @@
      ]
     }
    },
-   "last_success": "2026-12-21T01:33:00.720Z",
+   "last_success": "2026-12-21T07:54:17.488Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-21",
    "last_fail_body_hash": null,
-   "n_items": 241,
+   "n_items": 244,
    "zero_since": null,
-   "last_snapshot_t": "2026-12-21T01:33:00.720Z"
+   "last_snapshot_t": "2026-12-21T07:54:17.488Z"
   },
   "meteoalarm-atom": {
    "ledger": {
@@ -94536,6 +94602,102 @@
       "published": "2026-12-20T09:00:18.000Z",
       "valid_to": "2026-12-20T10:00:00.000Z",
       "msg_type": "Update",
+      "event": "Orange Fog warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.261221043218.PL805_01431": {
+      "first_seen": "2026-12-21T07:54:20.041Z",
+      "hash": "59cb546866ff50f47e70582a56ea6076a954edd1bdaa7fe184e2d6f19340ae24",
+      "key_hashes": {
+       "areaDesc": "a6d606013262",
+       "cap_link": "bb70a90d6a47",
+       "certainty": "a93a3a106e9b",
+       "effective": "99fb0d132498",
+       "entry_xml_hash": "87728f1c2ca7",
+       "event": "9a56e499692f",
+       "expires": "99c27d33aff1",
+       "geocodes": "adea2fee6000",
+       "identifier": "5ff63db9a81d",
+       "message_type": "e177b5907768",
+       "onset": "9c876dec2ea7",
+       "published": "fd923992f211",
+       "scope": "ff2e96a9a685",
+       "sent": "39ef9fff2c95",
+       "severity": "64b223fce89a",
+       "status": "516a5bec7439",
+       "title": "a5cf0c2c3a34",
+       "updated": "fd923992f211",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-21T04:32:18.000Z",
+      "valid_to": "2026-12-21T11:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Orange Fog warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.261221043020.PL804_01731": {
+      "first_seen": "2026-12-21T07:54:20.041Z",
+      "hash": "0f69e6ef046d6b9e9048bbd06c4ae759833ed89d915ad409e27676ecf913204b",
+      "key_hashes": {
+       "areaDesc": "f3a1c0d5e207",
+       "cap_link": "030c6502f97a",
+       "certainty": "a93a3a106e9b",
+       "effective": "8e318615c1f9",
+       "entry_xml_hash": "e6fa6d8ca547",
+       "event": "9a56e499692f",
+       "expires": "99c27d33aff1",
+       "geocodes": "6c7ca984a58b",
+       "identifier": "c32a68c6ab58",
+       "message_type": "e177b5907768",
+       "onset": "9c876dec2ea7",
+       "published": "9789bf517b62",
+       "scope": "ff2e96a9a685",
+       "sent": "f664bd8a7193",
+       "severity": "64b223fce89a",
+       "status": "516a5bec7439",
+       "title": "679dd88cb8ab",
+       "updated": "9789bf517b62",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-21T04:30:20.000Z",
+      "valid_to": "2026-12-21T11:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Orange Fog warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.261221042810.PL803_01781": {
+      "first_seen": "2026-12-21T07:54:20.041Z",
+      "hash": "403d4cd0f835d7bda976e6c95b775cfd68b7edddd07b0bd203f164e0264e42f4",
+      "key_hashes": {
+       "areaDesc": "7ed0d7a1ebf4",
+       "cap_link": "60440fd98b8c",
+       "certainty": "a93a3a106e9b",
+       "effective": "f9d48518eb6e",
+       "entry_xml_hash": "fb7d193eab75",
+       "event": "9a56e499692f",
+       "expires": "99c27d33aff1",
+       "geocodes": "e50fbe4f4b07",
+       "identifier": "b5fe07036dac",
+       "message_type": "e177b5907768",
+       "onset": "9c876dec2ea7",
+       "published": "4d1ce4b5282f",
+       "scope": "ff2e96a9a685",
+       "sent": "e51f435c96c1",
+       "severity": "64b223fce89a",
+       "status": "516a5bec7439",
+       "title": "d3a0ee488dc4",
+       "updated": "4d1ce4b5282f",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-21T04:28:10.000Z",
+      "valid_to": "2026-12-21T11:00:00.000Z",
+      "msg_type": "Alert",
       "event": "Orange Fog warning",
       "level": null,
       "n_areas": 1
@@ -204125,9 +204287,9 @@
       "gone_at": "2026-12-21T01:33:02.908Z"
      }
     },
-    "last_poll_t": "2026-12-21T01:33:02.908Z"
+    "last_poll_t": "2026-12-21T07:54:20.041Z"
    },
-   "last_feed_hash": "321c612ad44d7fa7d7ec5fd7c226332cbe4c568cdd330e47def1bceed6f4acba",
+   "last_feed_hash": "f7a2a8a033ff6b6994a58df78f8520c554bf9900fcc733d8602a656aae6acd54",
    "schema": {
     "hash": "b016417e7714dec7d2424de8362607abe242fa37e56cd0238a67ef494b2559da",
     "seen": {
@@ -204207,13 +204369,13 @@
      ]
     }
    },
-   "last_success": "2026-12-21T01:33:02.908Z",
+   "last_success": "2026-12-21T07:54:20.041Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-21",
    "last_fail_body_hash": null,
-   "n_items": 72,
+   "n_items": 75,
    "zero_since": null,
-   "last_snapshot_t": "2026-12-21T01:33:02.908Z"
+   "last_snapshot_t": "2026-12-21T07:54:20.041Z"
   }
  }
 }
