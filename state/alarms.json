@@ -1,1 +1,8 @@
-{}
+{
+ "imgw-meteo:stale": {
+  "first_failed_at": "2026-12-23T14:23:59.951Z",
+  "last_notified_at": "2026-12-23T14:23:59.951Z",
+  "notified": 1,
+  "message": "imgw-meteo: last successful poll 7.8h ago (2026-12-23T06:38:49.491Z), 1 consecutive failures"
+ }
+}

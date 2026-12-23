@@ -1783,9 +1783,9 @@
     }
    },
    "last_success": "2026-12-23T06:38:49.491Z",
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "last_snapshot_day": "2026-12-23",
-   "last_fail_body_hash": null,
+   "last_fail_body_hash": "571a53e5e9a7a43042d47000b531fed3f9d580d3ece5183a038fd7af8088de8b",
    "n_items": 2,
    "zero_since": null,
    "last_snapshot_t": "2026-12-23T00:45:44.162Z"
@@ -1840,30 +1840,6 @@
       "event": "Susza hydrologiczna",
       "level": "-1",
       "n_areas": 2
-     },
-     "hydro:2026:90:1e288358": {
-      "first_seen": "2026-08-16T04:51:08.768Z",
-      "hash": "c1be49772ad43ecb9211b7f475276ac2d5a4c01fde36d5027e8e35a32acaa1a7",
-      "key_hashes": {
-       "biuro": "1f885f047c04",
-       "data_do": "75ea2ad87bd2",
-       "data_od": "e6a2bb652d72",
-       "komentarz": "38e89c9f0b03",
-       "numer": "c05204d076c5",
-       "obszary": "c81df090a13e",
-       "opublikowano": "e9afec5be664",
-       "prawdopodobienstwo": "d77ccb69e3f9",
-       "przebieg": "6777d3fdac83",
-       "stopień": "6b54ef0f2b5a",
-       "zdarzenie": "d2c8f600f6dc"
-      },
-      "changes": 0,
-      "published": "2026-05-29T07:48:44.000Z",
-      "valid_to": null,
-      "msg_type": null,
-      "event": "Susza hydrologiczna",
-      "level": "-1",
-      "n_areas": 4
      },
      "hydro:2026:72:842c32a7": {
       "first_seen": "2026-08-16T04:51:08.768Z",
@@ -2009,101 +1985,29 @@
       "level": "-1",
       "n_areas": 5
      },
-     "hydro:2026:260:842c32a7": {
-      "first_seen": "2026-12-22T06:27:04.422Z",
-      "hash": "abc79f8da99eae40d9fc8a11b7d9021d5450f0b329a98159646403f873acd393",
-      "key_hashes": {
-       "biuro": "d53c646cb7ab",
-       "data_do": "ba42cea17f06",
-       "data_od": "38a4ec32c475",
-       "komentarz": "8f972118ed89",
-       "numer": "cf2aeeb62e54",
-       "obszary": "524a6e380d98",
-       "opublikowano": "86a22d5338fc",
-       "prawdopodobienstwo": "c05204d076c5",
-       "przebieg": "c48a5e41518e",
-       "stopień": "cc11310c456c",
-       "zdarzenie": "8edbe8ffc4e0"
-      },
-      "changes": 1,
-      "published": "2026-12-22T01:26:42.000Z",
-      "valid_to": "2026-12-23T09:00:00.000Z",
-      "msg_type": null,
-      "event": "Wezbranie z przekroczeniem stanów ostrzegawczych",
-      "level": "2",
-      "n_areas": 1
-     },
      "hydro:2026:262:842c32a7": {
       "first_seen": "2026-12-22T14:31:04.634Z",
-      "hash": "975e4b1bbb245f222011b8049d8e14b2dfa133a9ec5cefbe89169f16136b72fa",
+      "hash": "0ffbd83f532b1433f530fc36ab23d9bc7e1ef25d46af8326ed1baf596269085d",
       "key_hashes": {
        "biuro": "d53c646cb7ab",
-       "data_do": "ba42cea17f06",
-       "data_od": "dac4209ae3eb",
-       "komentarz": "78cfd50f04df",
+       "data_do": "b7d29bbf0689",
+       "data_od": "54ce19a229d0",
+       "komentarz": "172dbc68a3a3",
        "numer": "f04365c7d65f",
        "obszary": "abdaac91b990",
-       "opublikowano": "a33659d2dbdb",
+       "opublikowano": "6c61d0f3a599",
        "prawdopodobienstwo": "c05204d076c5",
        "przebieg": "0c8c4e55c0e2",
        "stopień": "391552c099c1",
        "zdarzenie": "98b3faedc67d"
       },
-      "changes": 0,
+      "changes": 1,
       "published": "2026-12-22T08:16:17.000Z",
-      "valid_to": "2026-12-23T09:00:00.000Z",
+      "valid_to": "2026-12-23T19:00:00.000Z",
       "msg_type": null,
       "event": "Gwałtowne wzrosty stanów wody",
       "level": "1",
       "n_areas": 4
-     },
-     "hydro:2026:261:842c32a7": {
-      "first_seen": "2026-12-22T14:31:04.634Z",
-      "hash": "5c6b512ac8176511318a770eb0ff50aae53908b45a231776ae633e653c14ea05",
-      "key_hashes": {
-       "biuro": "d53c646cb7ab",
-       "data_do": "ba42cea17f06",
-       "data_od": "8ce4d6641b5b",
-       "komentarz": "f6f5ba6341a2",
-       "numer": "9506b515a3a6",
-       "obszary": "a3da188195b3",
-       "opublikowano": "cf9a0f60fff6",
-       "prawdopodobienstwo": "c05204d076c5",
-       "przebieg": "4a4f633e6d7f",
-       "stopień": "391552c099c1",
-       "zdarzenie": "98b3faedc67d"
-      },
-      "changes": 0,
-      "published": "2026-12-22T08:23:44.000Z",
-      "valid_to": "2026-12-23T09:00:00.000Z",
-      "msg_type": null,
-      "event": "Gwałtowne wzrosty stanów wody",
-      "level": "1",
-      "n_areas": 26
-     },
-     "hydro:2026:263:842c32a7": {
-      "first_seen": "2026-12-22T14:31:04.634Z",
-      "hash": "529832090980e253b437ddbd902c08ad0aa16d6d3405bd933b228afa4fe6aef8",
-      "key_hashes": {
-       "biuro": "d53c646cb7ab",
-       "data_do": "ba42cea17f06",
-       "data_od": "d9837dfb7297",
-       "komentarz": "78cfd50f04df",
-       "numer": "60cd22ce43d3",
-       "obszary": "7a8e77995c86",
-       "opublikowano": "e587c1d08530",
-       "prawdopodobienstwo": "9728ac83eb87",
-       "przebieg": "38492140ec12",
-       "stopień": "391552c099c1",
-       "zdarzenie": "98b3faedc67d"
-      },
-      "changes": 0,
-      "published": "2026-12-22T13:10:24.000Z",
-      "valid_to": "2026-12-23T09:00:00.000Z",
-      "msg_type": null,
-      "event": "Gwałtowne wzrosty stanów wody",
-      "level": "1",
-      "n_areas": 1
      }
     },
     "gone": {
@@ -2782,11 +2686,115 @@
       "n_areas": 1,
       "last_seen": "2026-12-22T06:27:04.422Z",
       "gone_at": "2026-12-22T14:31:04.634Z"
+     },
+     "hydro:2026:90:1e288358": {
+      "first_seen": "2026-08-16T04:51:08.768Z",
+      "hash": "c1be49772ad43ecb9211b7f475276ac2d5a4c01fde36d5027e8e35a32acaa1a7",
+      "key_hashes": {
+       "biuro": "1f885f047c04",
+       "data_do": "75ea2ad87bd2",
+       "data_od": "e6a2bb652d72",
+       "komentarz": "38e89c9f0b03",
+       "numer": "c05204d076c5",
+       "obszary": "c81df090a13e",
+       "opublikowano": "e9afec5be664",
+       "prawdopodobienstwo": "d77ccb69e3f9",
+       "przebieg": "6777d3fdac83",
+       "stopień": "6b54ef0f2b5a",
+       "zdarzenie": "d2c8f600f6dc"
+      },
+      "changes": 0,
+      "published": "2026-05-29T07:48:44.000Z",
+      "valid_to": null,
+      "msg_type": null,
+      "event": "Susza hydrologiczna",
+      "level": "-1",
+      "n_areas": 4,
+      "last_seen": "2026-12-23T06:38:50.252Z",
+      "gone_at": "2026-12-23T14:23:55.775Z"
+     },
+     "hydro:2026:260:842c32a7": {
+      "first_seen": "2026-12-22T06:27:04.422Z",
+      "hash": "abc79f8da99eae40d9fc8a11b7d9021d5450f0b329a98159646403f873acd393",
+      "key_hashes": {
+       "biuro": "d53c646cb7ab",
+       "data_do": "ba42cea17f06",
+       "data_od": "38a4ec32c475",
+       "komentarz": "8f972118ed89",
+       "numer": "cf2aeeb62e54",
+       "obszary": "524a6e380d98",
+       "opublikowano": "86a22d5338fc",
+       "prawdopodobienstwo": "c05204d076c5",
+       "przebieg": "c48a5e41518e",
+       "stopień": "cc11310c456c",
+       "zdarzenie": "8edbe8ffc4e0"
+      },
+      "changes": 1,
+      "published": "2026-12-22T01:26:42.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": null,
+      "event": "Wezbranie z przekroczeniem stanów ostrzegawczych",
+      "level": "2",
+      "n_areas": 1,
+      "last_seen": "2026-12-23T06:38:50.252Z",
+      "gone_at": "2026-12-23T14:23:55.775Z"
+     },
+     "hydro:2026:261:842c32a7": {
+      "first_seen": "2026-12-22T14:31:04.634Z",
+      "hash": "5c6b512ac8176511318a770eb0ff50aae53908b45a231776ae633e653c14ea05",
+      "key_hashes": {
+       "biuro": "d53c646cb7ab",
+       "data_do": "ba42cea17f06",
+       "data_od": "8ce4d6641b5b",
+       "komentarz": "f6f5ba6341a2",
+       "numer": "9506b515a3a6",
+       "obszary": "a3da188195b3",
+       "opublikowano": "cf9a0f60fff6",
+       "prawdopodobienstwo": "c05204d076c5",
+       "przebieg": "4a4f633e6d7f",
+       "stopień": "391552c099c1",
+       "zdarzenie": "98b3faedc67d"
+      },
+      "changes": 0,
+      "published": "2026-12-22T08:23:44.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": null,
+      "event": "Gwałtowne wzrosty stanów wody",
+      "level": "1",
+      "n_areas": 26,
+      "last_seen": "2026-12-23T06:38:50.252Z",
+      "gone_at": "2026-12-23T14:23:55.775Z"
+     },
+     "hydro:2026:263:842c32a7": {
+      "first_seen": "2026-12-22T14:31:04.634Z",
+      "hash": "529832090980e253b437ddbd902c08ad0aa16d6d3405bd933b228afa4fe6aef8",
+      "key_hashes": {
+       "biuro": "d53c646cb7ab",
+       "data_do": "ba42cea17f06",
+       "data_od": "d9837dfb7297",
+       "komentarz": "78cfd50f04df",
+       "numer": "60cd22ce43d3",
+       "obszary": "7a8e77995c86",
+       "opublikowano": "e587c1d08530",
+       "prawdopodobienstwo": "9728ac83eb87",
+       "przebieg": "38492140ec12",
+       "stopień": "391552c099c1",
+       "zdarzenie": "98b3faedc67d"
+      },
+      "changes": 0,
+      "published": "2026-12-22T13:10:24.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": null,
+      "event": "Gwałtowne wzrosty stanów wody",
+      "level": "1",
+      "n_areas": 1,
+      "last_seen": "2026-12-23T06:38:50.252Z",
+      "gone_at": "2026-12-23T14:23:55.775Z"
      }
     },
-    "last_poll_t": "2026-12-23T06:38:50.252Z"
+    "last_poll_t": "2026-12-23T14:23:55.775Z"
    },
-   "last_feed_hash": "80f727953d8057d1549e881c42715cd51517bfe8d6eba9d78084e2609a3e2f1d",
+   "last_feed_hash": "ed93cabbe38ae563370143daef5d3cda3a8d3718d1871258b8ab35f78ec97117",
    "schema": {
     "hash": "815e7689dc98ae139e3b7fdcbe97d9bbe6e452d4b3e0fa76aec400808e79b532",
     "seen": {
@@ -2822,82 +2830,17 @@
      ]
     }
    },
-   "last_success": "2026-12-23T06:38:50.252Z",
+   "last_success": "2026-12-23T14:23:55.775Z",
    "consecutive_failures": 0,
-   "last_snapshot_day": "2026-12-22",
+   "last_snapshot_day": "2026-12-23",
    "last_fail_body_hash": null,
-   "n_items": 13,
+   "n_items": 9,
    "zero_since": null,
-   "last_snapshot_t": "2026-12-22T14:31:04.634Z"
+   "last_snapshot_t": "2026-12-23T14:23:55.775Z"
   },
   "imgw-osmet": {
    "ledger": {
-    "active": {
-     "Sk20261222104608290": {
-      "first_seen": "2026-12-22T14:31:04.958Z",
-      "hash": "b36591b757e63bea91cc1dc4621078953923b20f411c5e048ad270815339380d",
-      "key_hashes": {
-       "Comments": "4a73b4378094",
-       "Content": "d932309b900c",
-       "EnComments": "45f1160f7272",
-       "EnContent": "0895ef402ee6",
-       "EnPhenomenonName": "a67bf4b3e2d4",
-       "Level": "391552c099c1",
-       "LxReleaseDateTime": "23d947063a5c",
-       "LxValidFrom": "fbcb798bc9d3",
-       "LxValidTo": "c86d6bbd07a0",
-       "Name2": "f624642a0e44",
-       "PhenomenonCode": "1de6f2e7f5e8",
-       "PhenomenonName": "d08aa294a89e",
-       "Probability": "f369cb89fc62",
-       "Rcb": "5feceb66ffc8",
-       "ReleaseDateTime": "aeeafb5df803",
-       "SMS": "5625e716d3fa",
-       "ValidFrom": "3da60d68b625",
-       "ValidTo": "ee62568b6850",
-       "_teryt": "2bcd4666761b"
-      },
-      "changes": 3,
-      "published": "2026-12-22T10:46:00.000Z",
-      "valid_to": "2026-12-23T08:00:00.000Z",
-      "msg_type": null,
-      "event": "MG:Gęsta mgła",
-      "level": "1",
-      "n_areas": 52
-     },
-     "Sk20261222213513041": {
-      "first_seen": "2026-12-23T00:45:46.681Z",
-      "hash": "3fd699118b42225599559b61eff41d01df6a631a6c16411f7e392ccc1df6dd69",
-      "key_hashes": {
-       "Comments": "4a73b4378094",
-       "Content": "7c8a46614a97",
-       "EnComments": "45f1160f7272",
-       "EnContent": "677afb0ccaee",
-       "EnPhenomenonName": "a67bf4b3e2d4",
-       "Level": "391552c099c1",
-       "LxReleaseDateTime": "50fab84405ff",
-       "LxValidFrom": "d48183af6399",
-       "LxValidTo": "ea5f02246ef2",
-       "Name2": "f624642a0e44",
-       "PhenomenonCode": "1de6f2e7f5e8",
-       "PhenomenonName": "d08aa294a89e",
-       "Probability": "48449a14a4ff",
-       "Rcb": "5feceb66ffc8",
-       "ReleaseDateTime": "8082200cbb33",
-       "SMS": "c49468a8df56",
-       "ValidFrom": "15db4be34022",
-       "ValidTo": "9f1d2340c7eb",
-       "_teryt": "392ff373474f"
-      },
-      "changes": 0,
-      "published": "2026-12-22T21:35:00.000Z",
-      "valid_to": "2026-12-23T09:00:00.000Z",
-      "msg_type": null,
-      "event": "MG:Gęsta mgła",
-      "level": "1",
-      "n_areas": 12
-     }
-    },
+    "active": {},
     "gone": {
      "Sk20261208114116578": {
       "first_seen": "2026-12-08T20:16:23.272Z",
@@ -5108,11 +5051,79 @@
       "n_areas": 8,
       "last_seen": "2026-12-22T06:27:04.656Z",
       "gone_at": "2026-12-22T14:31:04.958Z"
+     },
+     "Sk20261222104608290": {
+      "first_seen": "2026-12-22T14:31:04.958Z",
+      "hash": "b36591b757e63bea91cc1dc4621078953923b20f411c5e048ad270815339380d",
+      "key_hashes": {
+       "Comments": "4a73b4378094",
+       "Content": "d932309b900c",
+       "EnComments": "45f1160f7272",
+       "EnContent": "0895ef402ee6",
+       "EnPhenomenonName": "a67bf4b3e2d4",
+       "Level": "391552c099c1",
+       "LxReleaseDateTime": "23d947063a5c",
+       "LxValidFrom": "fbcb798bc9d3",
+       "LxValidTo": "c86d6bbd07a0",
+       "Name2": "f624642a0e44",
+       "PhenomenonCode": "1de6f2e7f5e8",
+       "PhenomenonName": "d08aa294a89e",
+       "Probability": "f369cb89fc62",
+       "Rcb": "5feceb66ffc8",
+       "ReleaseDateTime": "aeeafb5df803",
+       "SMS": "5625e716d3fa",
+       "ValidFrom": "3da60d68b625",
+       "ValidTo": "ee62568b6850",
+       "_teryt": "2bcd4666761b"
+      },
+      "changes": 3,
+      "published": "2026-12-22T10:46:00.000Z",
+      "valid_to": "2026-12-23T08:00:00.000Z",
+      "msg_type": null,
+      "event": "MG:Gęsta mgła",
+      "level": "1",
+      "n_areas": 52,
+      "last_seen": "2026-12-23T06:38:50.461Z",
+      "gone_at": "2026-12-23T14:23:55.938Z"
+     },
+     "Sk20261222213513041": {
+      "first_seen": "2026-12-23T00:45:46.681Z",
+      "hash": "3fd699118b42225599559b61eff41d01df6a631a6c16411f7e392ccc1df6dd69",
+      "key_hashes": {
+       "Comments": "4a73b4378094",
+       "Content": "7c8a46614a97",
+       "EnComments": "45f1160f7272",
+       "EnContent": "677afb0ccaee",
+       "EnPhenomenonName": "a67bf4b3e2d4",
+       "Level": "391552c099c1",
+       "LxReleaseDateTime": "50fab84405ff",
+       "LxValidFrom": "d48183af6399",
+       "LxValidTo": "ea5f02246ef2",
+       "Name2": "f624642a0e44",
+       "PhenomenonCode": "1de6f2e7f5e8",
+       "PhenomenonName": "d08aa294a89e",
+       "Probability": "48449a14a4ff",
+       "Rcb": "5feceb66ffc8",
+       "ReleaseDateTime": "8082200cbb33",
+       "SMS": "c49468a8df56",
+       "ValidFrom": "15db4be34022",
+       "ValidTo": "9f1d2340c7eb",
+       "_teryt": "392ff373474f"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": null,
+      "event": "MG:Gęsta mgła",
+      "level": "1",
+      "n_areas": 12,
+      "last_seen": "2026-12-23T06:38:50.461Z",
+      "gone_at": "2026-12-23T14:23:55.938Z"
      }
     },
-    "last_poll_t": "2026-12-23T06:38:50.461Z"
+    "last_poll_t": "2026-12-23T14:23:55.938Z"
    },
-   "last_feed_hash": "6991ece4f0409e83ecbdb61c3452b768a3f4f6d4a301a9bb930ffb447103fafa",
+   "last_feed_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
    "schema": {
     "hash": "bb5b461dfb5ef0630ed9274378148858418949bf647e0a3216012db0f07ce8eb",
     "seen": {
@@ -5170,13 +5181,13 @@
      ]
     }
    },
-   "last_success": "2026-12-23T06:38:50.461Z",
+   "last_success": "2026-12-23T14:23:55.938Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-23",
    "last_fail_body_hash": null,
-   "last_snapshot_t": "2026-12-23T06:38:50.461Z",
-   "n_items": 2,
-   "zero_since": null
+   "last_snapshot_t": "2026-12-23T14:23:55.938Z",
+   "n_items": 0,
+   "zero_since": "2026-12-23T14:23:55.938Z"
   },
   "meteoalarm-json": {
    "ledger": {
@@ -84215,7 +84226,7 @@
       "gone_at": "2026-12-23T06:38:50.896Z"
      }
     },
-    "last_poll_t": "2026-12-23T06:38:50.896Z"
+    "last_poll_t": "2026-12-23T14:23:56.500Z"
    },
    "last_feed_hash": "d138f7fae484bd3f274152fcf722741d31c1c7bf135785446235cf1177229977",
    "schema": {
@@ -84301,7 +84312,7 @@
      ]
     }
    },
-   "last_success": "2026-12-23T06:38:50.896Z",
+   "last_success": "2026-12-23T14:23:56.500Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-23",
    "last_fail_body_hash": null,
@@ -170403,7 +170414,7 @@
       "gone_at": "2026-12-21T23:50:43.784Z"
      }
     },
-    "last_poll_t": "2026-12-23T06:38:52.732Z"
+    "last_poll_t": "2026-12-23T14:23:59.303Z"
    },
    "last_feed_hash": "1f51bb0d25f417c213237c2e17ad688e8215e3ab33c9f5fecffdaef17a916623",
    "schema": {
@@ -170485,7 +170496,7 @@
      ]
     }
    },
-   "last_success": "2026-12-23T06:38:52.732Z",
+   "last_success": "2026-12-23T14:23:59.303Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-23",
    "last_fail_body_hash": null,
