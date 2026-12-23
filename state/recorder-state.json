@@ -26,6 +26,30 @@
       "event": "Gęsta mgła",
       "level": "1",
       "n_areas": 52
+     },
+     "Sk20261222213513041": {
+      "first_seen": "2026-12-23T00:45:44.162Z",
+      "hash": "ccfd70dab754fc2dcb5e94b6723037574adffe0dea613f4a6f751475611f55bd",
+      "key_hashes": {
+       "biuro": "f624642a0e44",
+       "id": "c352ae5070d9",
+       "komentarz": "4a73b4378094",
+       "nazwa_zdarzenia": "d08aa294a89e",
+       "obowiazuje_do": "ba42cea17f06",
+       "obowiazuje_od": "1f66e2c88749",
+       "opublikowano": "3cb4919d7746",
+       "prawdopodobienstwo": "9728ac83eb87",
+       "stopien": "391552c099c1",
+       "teryt": "392ff373474f",
+       "tresc": "7c8a46614a97"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": null,
+      "event": "Gęsta mgła",
+      "level": "1",
+      "n_areas": 12
      }
     },
     "gone": {
@@ -1720,9 +1744,9 @@
       "gone_at": "2026-12-22T14:31:03.419Z"
      }
     },
-    "last_poll_t": "2026-12-22T20:32:58.742Z"
+    "last_poll_t": "2026-12-23T00:45:44.162Z"
    },
-   "last_feed_hash": "1845e50db9541dfe3a10cae19ad0d3740ebf8b90aca4f0b781aa31ca72d7bcef",
+   "last_feed_hash": "6604d0fed081c99c0aa1d0edf8018b60064a0c51d65544126f89ecd595e016e5",
    "schema": {
     "hash": "cd6c64de970696386cb234bbe656f68ffff51cf749f7048d3e4566b5c08a7d43",
     "seen": {
@@ -1758,13 +1782,13 @@
      ]
     }
    },
-   "last_success": "2026-12-22T20:32:58.742Z",
+   "last_success": "2026-12-23T00:45:44.162Z",
    "consecutive_failures": 0,
-   "last_snapshot_day": "2026-12-22",
+   "last_snapshot_day": "2026-12-23",
    "last_fail_body_hash": null,
-   "n_items": 1,
+   "n_items": 2,
    "zero_since": null,
-   "last_snapshot_t": "2026-12-22T14:31:03.419Z"
+   "last_snapshot_t": "2026-12-23T00:45:44.162Z"
   },
   "imgw-hydro": {
    "ledger": {
@@ -2760,7 +2784,7 @@
       "gone_at": "2026-12-22T14:31:04.634Z"
      }
     },
-    "last_poll_t": "2026-12-22T20:32:59.765Z"
+    "last_poll_t": "2026-12-23T00:45:46.443Z"
    },
    "last_feed_hash": "80f727953d8057d1549e881c42715cd51517bfe8d6eba9d78084e2609a3e2f1d",
    "schema": {
@@ -2798,7 +2822,7 @@
      ]
     }
    },
-   "last_success": "2026-12-22T20:32:59.765Z",
+   "last_success": "2026-12-23T00:45:46.443Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-22",
    "last_fail_body_hash": null,
@@ -2811,7 +2835,7 @@
     "active": {
      "Sk20261222104608290": {
       "first_seen": "2026-12-22T14:31:04.958Z",
-      "hash": "5a32f9852322af7d4183caa51060e6d49991d01fab731b112ce0b29bf780f690",
+      "hash": "a7e89c29ad09f2fca4cd7a7fb5cc307797e8ec03bbf58403d7d71852e70bcdcc",
       "key_hashes": {
        "Comments": "4a73b4378094",
        "Content": "d932309b900c",
@@ -2828,18 +2852,50 @@
        "Probability": "f369cb89fc62",
        "Rcb": "5feceb66ffc8",
        "ReleaseDateTime": "aeeafb5df803",
-       "SMS": "b82cfd9afdc9",
+       "SMS": "afe4c612bf82",
        "ValidFrom": "3da60d68b625",
        "ValidTo": "ee62568b6850",
        "_teryt": "2bcd4666761b"
       },
-      "changes": 1,
+      "changes": 2,
       "published": "2026-12-22T10:46:00.000Z",
       "valid_to": "2026-12-23T08:00:00.000Z",
       "msg_type": null,
       "event": "MG:Gęsta mgła",
       "level": "1",
       "n_areas": 52
+     },
+     "Sk20261222213513041": {
+      "first_seen": "2026-12-23T00:45:46.681Z",
+      "hash": "3fd699118b42225599559b61eff41d01df6a631a6c16411f7e392ccc1df6dd69",
+      "key_hashes": {
+       "Comments": "4a73b4378094",
+       "Content": "7c8a46614a97",
+       "EnComments": "45f1160f7272",
+       "EnContent": "677afb0ccaee",
+       "EnPhenomenonName": "a67bf4b3e2d4",
+       "Level": "391552c099c1",
+       "LxReleaseDateTime": "50fab84405ff",
+       "LxValidFrom": "d48183af6399",
+       "LxValidTo": "ea5f02246ef2",
+       "Name2": "f624642a0e44",
+       "PhenomenonCode": "1de6f2e7f5e8",
+       "PhenomenonName": "d08aa294a89e",
+       "Probability": "48449a14a4ff",
+       "Rcb": "5feceb66ffc8",
+       "ReleaseDateTime": "8082200cbb33",
+       "SMS": "c49468a8df56",
+       "ValidFrom": "15db4be34022",
+       "ValidTo": "9f1d2340c7eb",
+       "_teryt": "392ff373474f"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": null,
+      "event": "MG:Gęsta mgła",
+      "level": "1",
+      "n_areas": 12
      }
     },
     "gone": {
@@ -5054,9 +5110,9 @@
       "gone_at": "2026-12-22T14:31:04.958Z"
      }
     },
-    "last_poll_t": "2026-12-22T20:33:00.085Z"
+    "last_poll_t": "2026-12-23T00:45:46.681Z"
    },
-   "last_feed_hash": "93b4e1423419f9377da304f21d48fdef3a6aa911692c185b150c6139e5434a99",
+   "last_feed_hash": "e0e356e979c04b682fe3a2fafcf7b98a24f09621bdbebb78a2c7229779991387",
    "schema": {
     "hash": "bb5b461dfb5ef0630ed9274378148858418949bf647e0a3216012db0f07ce8eb",
     "seen": {
@@ -5114,12 +5170,12 @@
      ]
     }
    },
-   "last_success": "2026-12-22T20:33:00.085Z",
+   "last_success": "2026-12-23T00:45:46.681Z",
    "consecutive_failures": 0,
-   "last_snapshot_day": "2026-12-22",
+   "last_snapshot_day": "2026-12-23",
    "last_fail_body_hash": null,
-   "last_snapshot_t": "2026-12-22T20:33:00.085Z",
-   "n_items": 1,
+   "last_snapshot_t": "2026-12-23T00:45:46.681Z",
+   "n_items": 2,
    "zero_since": null
   },
   "meteoalarm-json": {
@@ -11261,6 +11317,270 @@
       "changes": 0,
       "published": "2026-12-22T10:46:00.000Z",
       "valid_to": "2026-12-23T08:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL2201": {
+      "first_seen": "2026-12-23T00:45:47.622Z",
+      "hash": "0d59d6502c19cd75a756239e523a106093d4c3c6c6e57055f152fc1b81a84d6f",
+      "key_hashes": {
+       "identifier": "117f146be283",
+       "incidents": "e177b5907768",
+       "info": "6c3f1096f530",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "50fab84405ff",
+       "status": "516a5bec7439",
+       "uuid": "f455065554b7"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL2203": {
+      "first_seen": "2026-12-23T00:45:47.622Z",
+      "hash": "7e7c42825d8a64eb2adc52ef5e337a14452b7baeaca8df26b7fd981a9c5eb304",
+      "key_hashes": {
+       "identifier": "e95d4f43280c",
+       "incidents": "e177b5907768",
+       "info": "ca12c926b7c0",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "50fab84405ff",
+       "status": "516a5bec7439",
+       "uuid": "55b23d3dfb56"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL2212": {
+      "first_seen": "2026-12-23T00:45:47.622Z",
+      "hash": "2bfe3cb5b34fafcebf56c13093d48ed8c22e0cbce2850877f1db5b283226c13f",
+      "key_hashes": {
+       "identifier": "1a37789ff4d1",
+       "incidents": "e177b5907768",
+       "info": "92ca02dc3bae",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "50fab84405ff",
+       "status": "516a5bec7439",
+       "uuid": "2fa610eb4ef4"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL2263": {
+      "first_seen": "2026-12-23T00:45:47.622Z",
+      "hash": "91ffa1d9f7b6df15ecdcf0ff7fc45d73234fa6df00b9459a1ae56f45b2d800bb",
+      "key_hashes": {
+       "identifier": "670459016a7e",
+       "incidents": "e177b5907768",
+       "info": "2a41aa61434b",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "50fab84405ff",
+       "status": "516a5bec7439",
+       "uuid": "a17707b9f24d"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL3209": {
+      "first_seen": "2026-12-23T00:45:47.622Z",
+      "hash": "c4fb1e366d7dca3324fd39e47fc12c5ba0b4255e2dae296af55688a0d93d412e",
+      "key_hashes": {
+       "identifier": "623d66ac70df",
+       "incidents": "e177b5907768",
+       "info": "6f45ecc42c0b",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "50fab84405ff",
+       "status": "516a5bec7439",
+       "uuid": "0056ca53f8ab"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL3201": {
+      "first_seen": "2026-12-23T00:45:47.622Z",
+      "hash": "fe8104daee09b32cabb74489c4be8215a9a428d448270fbb3c7425859ed5e4cf",
+      "key_hashes": {
+       "identifier": "74d2446208b1",
+       "incidents": "e177b5907768",
+       "info": "7d55caf999d9",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "50fab84405ff",
+       "status": "516a5bec7439",
+       "uuid": "8d6103dc33a1"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL3213": {
+      "first_seen": "2026-12-23T00:45:47.622Z",
+      "hash": "8e9b27f414074df2de1341382bf4e11854070e02931ad9d94804d77f4c3e668b",
+      "key_hashes": {
+       "identifier": "648c775f05db",
+       "incidents": "e177b5907768",
+       "info": "dc65bdfffdd3",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "50fab84405ff",
+       "status": "516a5bec7439",
+       "uuid": "6f264e30cef8"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL3203": {
+      "first_seen": "2026-12-23T00:45:47.622Z",
+      "hash": "1588542537bf3ae8c2cb3ea9df858409741189a259d0e338e4f3d6437ea488fd",
+      "key_hashes": {
+       "identifier": "7a25226ff9a0",
+       "incidents": "e177b5907768",
+       "info": "2aad9bc15f9a",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "50fab84405ff",
+       "status": "516a5bec7439",
+       "uuid": "643a1eb9e145"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL3215": {
+      "first_seen": "2026-12-23T00:45:47.622Z",
+      "hash": "d10d8e0616faac223a519f17034fdce1044061c0ef9f85f904365424584c1bbb",
+      "key_hashes": {
+       "identifier": "d03f05e02020",
+       "incidents": "e177b5907768",
+       "info": "4cbfd6aedbf0",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "50fab84405ff",
+       "status": "516a5bec7439",
+       "uuid": "088b55f51b35"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL3218": {
+      "first_seen": "2026-12-23T00:45:47.622Z",
+      "hash": "6c111682495ad5e795b2f7ed9ddcc376a77ca2d55824f7eda2162d9a34abdb07",
+      "key_hashes": {
+       "identifier": "87967aebb997",
+       "incidents": "e177b5907768",
+       "info": "564dcd005d95",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "50fab84405ff",
+       "status": "516a5bec7439",
+       "uuid": "dfb392a55be2"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL3216": {
+      "first_seen": "2026-12-23T00:45:47.622Z",
+      "hash": "ac142045699f8ca7a966d5c242aec6766bc91a121a490786f556ed98eeefc73b",
+      "key_hashes": {
+       "identifier": "ba0b123646fa",
+       "incidents": "e177b5907768",
+       "info": "4a8937363779",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "50fab84405ff",
+       "status": "516a5bec7439",
+       "uuid": "9b40e545968b"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL3261": {
+      "first_seen": "2026-12-23T00:45:47.622Z",
+      "hash": "7b3ac57615ae240e05a4727eb821c6a7238beba2b00fdef5325f8a3aa748f79c",
+      "key_hashes": {
+       "identifier": "179c85cea02a",
+       "incidents": "e177b5907768",
+       "info": "8f451aea2b06",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "50fab84405ff",
+       "status": "516a5bec7439",
+       "uuid": "1c49feca8c43"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
       "msg_type": "Alert",
       "event": "Yellow Fog warning",
       "level": "2; yellow; Moderate",
@@ -84035,9 +84355,9 @@
       "gone_at": "2026-12-22T06:27:05.872Z"
      }
     },
-    "last_poll_t": "2026-12-22T20:33:01.225Z"
+    "last_poll_t": "2026-12-23T00:45:47.622Z"
    },
-   "last_feed_hash": "9f16b2545ee4af325117e0c09419a72ab6d06de6495336ba1e2c83f404c0ab30",
+   "last_feed_hash": "2de00b2899619e3eb2ed9706aa55c2471ac7952795c5df838cdfba9a86468806",
    "schema": {
     "hash": "30af7b8008a1f6d76138d3a627845612cbfe8104a6140d88eecc8b1181decf2b",
     "seen": {
@@ -84121,13 +84441,13 @@
      ]
     }
    },
-   "last_success": "2026-12-22T20:33:01.225Z",
+   "last_success": "2026-12-23T00:45:47.622Z",
    "consecutive_failures": 0,
-   "last_snapshot_day": "2026-12-22",
+   "last_snapshot_day": "2026-12-23",
    "last_fail_body_hash": null,
-   "n_items": 278,
+   "n_items": 290,
    "zero_since": null,
-   "last_snapshot_t": "2026-12-22T14:31:05.721Z"
+   "last_snapshot_t": "2026-12-23T00:45:47.622Z"
   },
   "meteoalarm-atom": {
    "ledger": {
@@ -88639,6 +88959,390 @@
       "changes": 0,
       "published": "2026-12-22T10:46:00.000Z",
       "valid_to": "2026-12-23T08:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL3261": {
+      "first_seen": "2026-12-23T00:45:50.001Z",
+      "hash": "8244c52e2391b792d84fe334912d34632733af636d0e1f44cccc7b693be57434",
+      "key_hashes": {
+       "areaDesc": "68eae3e84b31",
+       "cap_link": "d4ebcac06afa",
+       "certainty": "a93a3a106e9b",
+       "effective": "332bf9897cb0",
+       "entry_xml_hash": "679329ce063c",
+       "event": "2160524e6708",
+       "expires": "a33c6ff9bc20",
+       "geocodes": "007d0d292a8d",
+       "identifier": "179c85cea02a",
+       "message_type": "e177b5907768",
+       "onset": "fa4e1a7e8ad2",
+       "published": "0dc6dad2d688",
+       "scope": "ff2e96a9a685",
+       "sent": "332bf9897cb0",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "40df778a09d1",
+       "updated": "0dc6dad2d688",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL3216": {
+      "first_seen": "2026-12-23T00:45:50.001Z",
+      "hash": "e271b53131b2fd1255541f0bc60f1bbc22bcd042a083925171623b7db7673060",
+      "key_hashes": {
+       "areaDesc": "5fd44d846e02",
+       "cap_link": "21f410c23441",
+       "certainty": "a93a3a106e9b",
+       "effective": "332bf9897cb0",
+       "entry_xml_hash": "1219f907e9ff",
+       "event": "2160524e6708",
+       "expires": "a33c6ff9bc20",
+       "geocodes": "715c1a69c9a5",
+       "identifier": "ba0b123646fa",
+       "message_type": "e177b5907768",
+       "onset": "fa4e1a7e8ad2",
+       "published": "0dc6dad2d688",
+       "scope": "ff2e96a9a685",
+       "sent": "332bf9897cb0",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "b39a397c741c",
+       "updated": "0dc6dad2d688",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL3218": {
+      "first_seen": "2026-12-23T00:45:50.001Z",
+      "hash": "a1e27cf279787c4baef64af48d37383178a70a4d1e64c5e956bea043eb6c80c8",
+      "key_hashes": {
+       "areaDesc": "00821befa8ec",
+       "cap_link": "012822fb3f3f",
+       "certainty": "a93a3a106e9b",
+       "effective": "332bf9897cb0",
+       "entry_xml_hash": "62e7b0032e94",
+       "event": "2160524e6708",
+       "expires": "a33c6ff9bc20",
+       "geocodes": "9042d06b0d2e",
+       "identifier": "87967aebb997",
+       "message_type": "e177b5907768",
+       "onset": "fa4e1a7e8ad2",
+       "published": "0dc6dad2d688",
+       "scope": "ff2e96a9a685",
+       "sent": "332bf9897cb0",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "6ef28cdbad96",
+       "updated": "0dc6dad2d688",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL3215": {
+      "first_seen": "2026-12-23T00:45:50.001Z",
+      "hash": "f788ee6a889b0131d55a2e12f82324eded1446faed525e57751c2b76d792b3d3",
+      "key_hashes": {
+       "areaDesc": "59097ab91a42",
+       "cap_link": "67922cbf310a",
+       "certainty": "a93a3a106e9b",
+       "effective": "332bf9897cb0",
+       "entry_xml_hash": "b72ae9a2eee9",
+       "event": "2160524e6708",
+       "expires": "a33c6ff9bc20",
+       "geocodes": "bd35fc7ecc35",
+       "identifier": "d03f05e02020",
+       "message_type": "e177b5907768",
+       "onset": "fa4e1a7e8ad2",
+       "published": "0dc6dad2d688",
+       "scope": "ff2e96a9a685",
+       "sent": "332bf9897cb0",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "80e92ccba994",
+       "updated": "0dc6dad2d688",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL3203": {
+      "first_seen": "2026-12-23T00:45:50.001Z",
+      "hash": "69cce3587d803e2a41c90103a7a29c913f1ded3500154bbc9524971bb89f2178",
+      "key_hashes": {
+       "areaDesc": "dcffe737ad46",
+       "cap_link": "a9eb1f13a8b4",
+       "certainty": "a93a3a106e9b",
+       "effective": "332bf9897cb0",
+       "entry_xml_hash": "285a19970af0",
+       "event": "2160524e6708",
+       "expires": "a33c6ff9bc20",
+       "geocodes": "7db445119bb3",
+       "identifier": "7a25226ff9a0",
+       "message_type": "e177b5907768",
+       "onset": "fa4e1a7e8ad2",
+       "published": "0dc6dad2d688",
+       "scope": "ff2e96a9a685",
+       "sent": "332bf9897cb0",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "9992bff8bd08",
+       "updated": "0dc6dad2d688",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL3213": {
+      "first_seen": "2026-12-23T00:45:50.001Z",
+      "hash": "55cf89cbed864211621aa733f7b9ce512a2dfa720e59b95358f62d79effedeeb",
+      "key_hashes": {
+       "areaDesc": "c54331bd8ab9",
+       "cap_link": "4f63900bf615",
+       "certainty": "a93a3a106e9b",
+       "effective": "332bf9897cb0",
+       "entry_xml_hash": "f21d72dc74ca",
+       "event": "2160524e6708",
+       "expires": "a33c6ff9bc20",
+       "geocodes": "e603aae90f0f",
+       "identifier": "648c775f05db",
+       "message_type": "e177b5907768",
+       "onset": "fa4e1a7e8ad2",
+       "published": "0dc6dad2d688",
+       "scope": "ff2e96a9a685",
+       "sent": "332bf9897cb0",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "28b473a23eda",
+       "updated": "0dc6dad2d688",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL3201": {
+      "first_seen": "2026-12-23T00:45:50.001Z",
+      "hash": "c25e6df09c37bc2ceb663b4ddea72fb0912e02b4408099f99b661fee900e54ac",
+      "key_hashes": {
+       "areaDesc": "f313d959fc2d",
+       "cap_link": "0e95599a49be",
+       "certainty": "a93a3a106e9b",
+       "effective": "332bf9897cb0",
+       "entry_xml_hash": "1323ff9e7369",
+       "event": "2160524e6708",
+       "expires": "a33c6ff9bc20",
+       "geocodes": "7da705c79824",
+       "identifier": "74d2446208b1",
+       "message_type": "e177b5907768",
+       "onset": "fa4e1a7e8ad2",
+       "published": "0dc6dad2d688",
+       "scope": "ff2e96a9a685",
+       "sent": "332bf9897cb0",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "3b27839dfeed",
+       "updated": "0dc6dad2d688",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL3209": {
+      "first_seen": "2026-12-23T00:45:50.001Z",
+      "hash": "bdfb15a7b808242543f79b49d98fc605b22ce565ef56abb33465cb968e8f579c",
+      "key_hashes": {
+       "areaDesc": "b7b2fe664e6c",
+       "cap_link": "c92969bf6f0b",
+       "certainty": "a93a3a106e9b",
+       "effective": "332bf9897cb0",
+       "entry_xml_hash": "46c818ea4d2c",
+       "event": "2160524e6708",
+       "expires": "a33c6ff9bc20",
+       "geocodes": "8aa9da1fd8aa",
+       "identifier": "623d66ac70df",
+       "message_type": "e177b5907768",
+       "onset": "fa4e1a7e8ad2",
+       "published": "0dc6dad2d688",
+       "scope": "ff2e96a9a685",
+       "sent": "332bf9897cb0",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "c59d304d4a60",
+       "updated": "0dc6dad2d688",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL2263": {
+      "first_seen": "2026-12-23T00:45:50.001Z",
+      "hash": "7f22f8d587497fe06b56e2d7269b62cfee8dd64404d9c624b1143d12524509aa",
+      "key_hashes": {
+       "areaDesc": "1fdbdc45f218",
+       "cap_link": "64773e6033db",
+       "certainty": "a93a3a106e9b",
+       "effective": "332bf9897cb0",
+       "entry_xml_hash": "ba143a9043b6",
+       "event": "2160524e6708",
+       "expires": "a33c6ff9bc20",
+       "geocodes": "9f6ac8080642",
+       "identifier": "670459016a7e",
+       "message_type": "e177b5907768",
+       "onset": "fa4e1a7e8ad2",
+       "published": "0dc6dad2d688",
+       "scope": "ff2e96a9a685",
+       "sent": "332bf9897cb0",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "685aeac5fd06",
+       "updated": "0dc6dad2d688",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL2212": {
+      "first_seen": "2026-12-23T00:45:50.001Z",
+      "hash": "5ffe9ac1acfbae4f9c72e537c70b550c9218c16b8910c96da2375fd374f7acf8",
+      "key_hashes": {
+       "areaDesc": "09630774b7db",
+       "cap_link": "02a1a9f2297d",
+       "certainty": "a93a3a106e9b",
+       "effective": "332bf9897cb0",
+       "entry_xml_hash": "d888eebca0d9",
+       "event": "2160524e6708",
+       "expires": "a33c6ff9bc20",
+       "geocodes": "c5f93a9e405f",
+       "identifier": "1a37789ff4d1",
+       "message_type": "e177b5907768",
+       "onset": "fa4e1a7e8ad2",
+       "published": "0dc6dad2d688",
+       "scope": "ff2e96a9a685",
+       "sent": "332bf9897cb0",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "cbc39d5cb871",
+       "updated": "0dc6dad2d688",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL2203": {
+      "first_seen": "2026-12-23T00:45:50.001Z",
+      "hash": "343d0a4524038e1ab62abe9ee9a29bd26cb155529ed432470748f2cbb1812831",
+      "key_hashes": {
+       "areaDesc": "184446508fd2",
+       "cap_link": "0b1b2328773a",
+       "certainty": "a93a3a106e9b",
+       "effective": "332bf9897cb0",
+       "entry_xml_hash": "905e7e0df8de",
+       "event": "2160524e6708",
+       "expires": "a33c6ff9bc20",
+       "geocodes": "17421d03b284",
+       "identifier": "e95d4f43280c",
+       "message_type": "e177b5907768",
+       "onset": "fa4e1a7e8ad2",
+       "published": "0dc6dad2d688",
+       "scope": "ff2e96a9a685",
+       "sent": "332bf9897cb0",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "df377d930d29",
+       "updated": "0dc6dad2d688",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Fog warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261222213513041.PL2201": {
+      "first_seen": "2026-12-23T00:45:50.001Z",
+      "hash": "ad7e7cfeca78dad8ca48d5586754a842b65122bc65fb220307ba6e046d9dcf51",
+      "key_hashes": {
+       "areaDesc": "7ecc12919b9e",
+       "cap_link": "aa2e29cb546e",
+       "certainty": "a93a3a106e9b",
+       "effective": "332bf9897cb0",
+       "entry_xml_hash": "3cd78c275ece",
+       "event": "2160524e6708",
+       "expires": "a33c6ff9bc20",
+       "geocodes": "58da931aa22c",
+       "identifier": "117f146be283",
+       "message_type": "e177b5907768",
+       "onset": "fa4e1a7e8ad2",
+       "published": "0dc6dad2d688",
+       "scope": "ff2e96a9a685",
+       "sent": "332bf9897cb0",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "ea6cbafcb659",
+       "updated": "0dc6dad2d688",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-22T21:35:00.000Z",
+      "valid_to": "2026-12-23T09:00:00.000Z",
       "msg_type": "Alert",
       "event": "Yellow Fog warning",
       "level": null,
@@ -180243,9 +180947,9 @@
       "gone_at": "2026-12-21T23:50:43.784Z"
      }
     },
-    "last_poll_t": "2026-12-22T20:33:04.401Z"
+    "last_poll_t": "2026-12-23T00:45:50.001Z"
    },
-   "last_feed_hash": "f2d41bb22b327c2ec03ac4e72a5ef5e84b06508f413dc6c66603300e2e38f67b",
+   "last_feed_hash": "1f51bb0d25f417c213237c2e17ad688e8215e3ab33c9f5fecffdaef17a916623",
    "schema": {
     "hash": "b016417e7714dec7d2424de8362607abe242fa37e56cd0238a67ef494b2559da",
     "seen": {
@@ -180325,13 +181029,13 @@
      ]
     }
    },
-   "last_success": "2026-12-22T20:33:04.401Z",
+   "last_success": "2026-12-23T00:45:50.001Z",
    "consecutive_failures": 0,
-   "last_snapshot_day": "2026-12-22",
+   "last_snapshot_day": "2026-12-23",
    "last_fail_body_hash": null,
-   "n_items": 141,
+   "n_items": 153,
    "zero_since": null,
-   "last_snapshot_t": "2026-12-22T14:31:08.603Z"
+   "last_snapshot_t": "2026-12-23T00:45:50.001Z"
   }
  }
 }
