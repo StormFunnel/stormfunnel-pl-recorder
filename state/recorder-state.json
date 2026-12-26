@@ -1304,7 +1304,7 @@
       "gone_at": "2026-12-26T13:30:39.320Z"
      }
     },
-    "last_poll_t": "2026-12-26T18:23:13.267Z"
+    "last_poll_t": "2026-12-26T22:18:23.997Z"
    },
    "last_feed_hash": "b5f4087b76fbd5a07b703a64f0351862d727d9bb1932d345c4cca0fd81b2a87c",
    "schema": {
@@ -1342,7 +1342,7 @@
      ]
     }
    },
-   "last_success": "2026-12-26T18:23:13.267Z",
+   "last_success": "2026-12-26T22:18:23.997Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-26",
    "last_fail_body_hash": null,
@@ -1475,23 +1475,23 @@
      },
      "hydro:2026:268:842c32a7": {
       "first_seen": "2026-12-26T18:23:14.260Z",
-      "hash": "1b8934dc3f680403f24527409ce1a1a78e4dc76021f1c0f11826e04629c6667c",
+      "hash": "a0432d6f875be5af97358fe165d9ed494c679bc3bc4f4b7117e320ca96437d55",
       "key_hashes": {
        "biuro": "d53c646cb7ab",
-       "data_do": "e0ee40b6b93f",
-       "data_od": "be8f4de81bae",
-       "komentarz": "78cfd50f04df",
+       "data_do": "001ea7cbb3f1",
+       "data_od": "bbe0ab925638",
+       "komentarz": "829570d1dc32",
        "numer": "c8667ccb085d",
        "obszary": "ec36f9d2efa1",
-       "opublikowano": "6cb88b12b887",
+       "opublikowano": "f10bf9b66f1e",
        "prawdopodobienstwo": "c05204d076c5",
        "przebieg": "02e093302fab",
        "stopień": "cc11310c456c",
        "zdarzenie": "8edbe8ffc4e0"
       },
-      "changes": 0,
+      "changes": 1,
       "published": "2026-12-26T13:42:03.000Z",
-      "valid_to": "2026-12-26T20:00:00.000Z",
+      "valid_to": "2026-12-27T07:00:00.000Z",
       "msg_type": null,
       "event": "Wezbranie z przekroczeniem stanów ostrzegawczych",
       "level": "2",
@@ -2488,9 +2488,9 @@
       "gone_at": "2026-12-26T13:30:40.349Z"
      }
     },
-    "last_poll_t": "2026-12-26T18:23:14.260Z"
+    "last_poll_t": "2026-12-26T22:18:25.232Z"
    },
-   "last_feed_hash": "2d0974ffb3b1b13cda8384198803c9887673611a306402ce0dc34e06abb54769",
+   "last_feed_hash": "081cb48fd6ee0c2284d1cb03a9b0b32641f8f3c82a33b8247aa062cbee4257d1",
    "schema": {
     "hash": "815e7689dc98ae139e3b7fdcbe97d9bbe6e452d4b3e0fa76aec400808e79b532",
     "seen": {
@@ -2526,20 +2526,20 @@
      ]
     }
    },
-   "last_success": "2026-12-26T18:23:14.260Z",
+   "last_success": "2026-12-26T22:18:25.232Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-26",
    "last_fail_body_hash": null,
    "n_items": 6,
    "zero_since": null,
-   "last_snapshot_t": "2026-12-26T18:23:14.260Z"
+   "last_snapshot_t": "2026-12-26T22:18:25.232Z"
   },
   "imgw-osmet": {
    "ledger": {
     "active": {
      "Po20261226105532884": {
       "first_seen": "2026-12-26T13:30:40.509Z",
-      "hash": "01b9ba9bf1ef909f8ad3e7dafa9b733b6fb4f85cf80d246c8f443d632ca56874",
+      "hash": "c20aa32ea1dd91bee6c47ee0d46c363086c58cbb4a4cfe12cf4a1c726c90ecad",
       "key_hashes": {
        "Comments": "4a73b4378094",
        "Content": "d277c5ffb971",
@@ -2556,12 +2556,12 @@
        "Probability": "48449a14a4ff",
        "Rcb": "5feceb66ffc8",
        "ReleaseDateTime": "ca5d6806e445",
-       "SMS": "251e56bf57b3",
+       "SMS": "5049feda55aa",
        "ValidFrom": "07690ba8b0dd",
        "ValidTo": "f150676d38dd",
        "_teryt": "8b209d479462"
       },
-      "changes": 1,
+      "changes": 2,
       "published": "2026-12-26T10:55:00.000Z",
       "valid_to": "2026-12-27T09:00:00.000Z",
       "msg_type": null,
@@ -4238,9 +4238,9 @@
       "gone_at": "2026-12-26T13:30:40.509Z"
      }
     },
-    "last_poll_t": "2026-12-26T18:23:14.399Z"
+    "last_poll_t": "2026-12-26T22:18:25.368Z"
    },
-   "last_feed_hash": "4ec93b018c70df525389f75818dd36a7c8546c64c5b5a1807494240e63b990cf",
+   "last_feed_hash": "8df5f61918456f3897517bf8ef7db9ff5cb33e1f48b763cca7e61803b9c9bd98",
    "schema": {
     "hash": "bb5b461dfb5ef0630ed9274378148858418949bf647e0a3216012db0f07ce8eb",
     "seen": {
@@ -4298,11 +4298,11 @@
      ]
     }
    },
-   "last_success": "2026-12-26T18:23:14.399Z",
+   "last_success": "2026-12-26T22:18:25.368Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-26",
    "last_fail_body_hash": null,
-   "last_snapshot_t": "2026-12-26T18:23:14.399Z",
+   "last_snapshot_t": "2026-12-26T22:18:25.368Z",
    "n_items": 1,
    "zero_since": null
   },
@@ -70937,7 +70937,7 @@
       "gone_at": "2026-12-26T06:18:17.933Z"
      }
     },
-    "last_poll_t": "2026-12-26T18:23:15.084Z"
+    "last_poll_t": "2026-12-26T22:18:25.992Z"
    },
    "last_feed_hash": "c8c8c12a9c7c9fee729e21819ed6bd3b4ed84093d865d22d818fbfbb72c6f84f",
    "schema": {
@@ -71022,7 +71022,7 @@
      ]
     }
    },
-   "last_success": "2026-12-26T18:23:15.084Z",
+   "last_success": "2026-12-26T22:18:25.992Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-26",
    "last_fail_body_hash": null,
@@ -132238,7 +132238,7 @@
       "gone_at": "2026-12-26T06:18:19.923Z"
      }
     },
-    "last_poll_t": "2026-12-26T18:23:17.151Z"
+    "last_poll_t": "2026-12-26T22:18:28.168Z"
    },
    "last_feed_hash": "47ce41781ac910068b8180c92246ff01f94f2762c02ed805b6203f3a38bfc7cb",
    "schema": {
@@ -132320,7 +132320,7 @@
      ]
     }
    },
-   "last_success": "2026-12-26T18:23:17.151Z",
+   "last_success": "2026-12-26T22:18:28.168Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-26",
    "last_fail_body_hash": null,
