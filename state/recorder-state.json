@@ -50,61 +50,33 @@
       "event": "Silny wiatr",
       "level": "1",
       "n_areas": 4
+     },
+     "Sk20261230193304816": {
+      "first_seen": "2026-12-30T22:31:21.442Z",
+      "hash": "79fe1b10b1a8b811dfa723f38b2845badc32ad8eb96cf3b3e68cde5f2ce0566c",
+      "key_hashes": {
+       "biuro": "f624642a0e44",
+       "id": "41991c7705c3",
+       "komentarz": "4a73b4378094",
+       "nazwa_zdarzenia": "99264e1739e3",
+       "obowiazuje_do": "dfe0ecf2e698",
+       "obowiazuje_od": "12fbfc614756",
+       "opublikowano": "322cc3b27475",
+       "prawdopodobienstwo": "9728ac83eb87",
+       "stopien": "391552c099c1",
+       "teryt": "d2a0858eb3bd",
+       "tresc": "cea3e72af745"
+      },
+      "changes": 0,
+      "published": "2026-12-30T19:33:00.000Z",
+      "valid_to": "2027-01-01T06:00:00.000Z",
+      "msg_type": null,
+      "event": "Intensywne opady deszczu",
+      "level": "1",
+      "n_areas": 2
      }
     },
     "gone": {
-     "Sk20261215094351218": {
-      "first_seen": "2026-12-15T16:04:34.134Z",
-      "hash": "f6ae05c0e9af37803f28ad88edc41fe0c862a2343e1b0052f3da65594ba90600",
-      "key_hashes": {
-       "biuro": "f624642a0e44",
-       "id": "0e26cb471e59",
-       "komentarz": "ddababa691dc",
-       "nazwa_zdarzenia": "e5d45733d3b1",
-       "obowiazuje_do": "09b505b06e3c",
-       "obowiazuje_od": "a5f45c703775",
-       "opublikowano": "463414c11008",
-       "prawdopodobienstwo": "c05204d076c5",
-       "stopien": "cc11310c456c",
-       "teryt": "22632b74d61f",
-       "tresc": "fc886667d937"
-      },
-      "changes": 0,
-      "published": "2026-12-15T09:43:00.000Z",
-      "valid_to": "2026-12-16T17:00:00.000Z",
-      "msg_type": null,
-      "event": "Opady marznące",
-      "level": "2",
-      "n_areas": 3,
-      "last_seen": "2026-12-16T07:41:39.252Z",
-      "gone_at": "2026-12-16T18:27:19.299Z"
-     },
-     "Sk20261215094346767": {
-      "first_seen": "2026-12-15T16:04:34.134Z",
-      "hash": "fb006d98531f592ab1d4b1f9d4bb97dfaa1012b4b6b486b95d298d710123b733",
-      "key_hashes": {
-       "biuro": "f624642a0e44",
-       "id": "72b51f4590ed",
-       "komentarz": "4a73b4378094",
-       "nazwa_zdarzenia": "e5d45733d3b1",
-       "obowiazuje_do": "8d70e2cbb552",
-       "obowiazuje_od": "f24a80437886",
-       "opublikowano": "463414c11008",
-       "prawdopodobienstwo": "c05204d076c5",
-       "stopien": "cc11310c456c",
-       "teryt": "d6774f48d951",
-       "tresc": "157971753ac4"
-      },
-      "changes": 0,
-      "published": "2026-12-15T09:43:00.000Z",
-      "valid_to": "2026-12-16T14:00:00.000Z",
-      "msg_type": null,
-      "event": "Opady marznące",
-      "level": "2",
-      "n_areas": 5,
-      "last_seen": "2026-12-16T07:41:39.252Z",
-      "gone_at": "2026-12-16T18:27:19.299Z"
-     },
      "Sk20261216163555387": {
       "first_seen": "2026-12-16T18:27:19.299Z",
       "hash": "8180eb71ba6ef473de85ca4011313c80b2b5d9c5a0357139fb1b92ed3c830653",
@@ -886,9 +858,9 @@
       "gone_at": "2026-12-30T16:38:50.684Z"
      }
     },
-    "last_poll_t": "2026-12-30T16:38:50.684Z"
+    "last_poll_t": "2026-12-30T22:31:21.442Z"
    },
-   "last_feed_hash": "555bb22e5ac7fcf4a93be660108dc9ff7eb32d5a5e0adf94d26c6563c74f85af",
+   "last_feed_hash": "b67f3c9199bbdb7d871a2c703bd34603768763ccc6d72ec9d1bb287d2cc30b22",
    "schema": {
     "hash": "cd6c64de970696386cb234bbe656f68ffff51cf749f7048d3e4566b5c08a7d43",
     "seen": {
@@ -924,13 +896,13 @@
      ]
     }
    },
-   "last_success": "2026-12-30T16:38:50.684Z",
+   "last_success": "2026-12-30T22:31:21.442Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-30",
    "last_fail_body_hash": null,
-   "n_items": 2,
+   "n_items": 3,
    "zero_since": null,
-   "last_snapshot_t": "2026-12-30T16:38:50.684Z"
+   "last_snapshot_t": "2026-12-30T22:31:21.442Z"
   },
   "imgw-hydro": {
    "ledger": {
@@ -1009,32 +981,6 @@
      }
     },
     "gone": {
-     "hydro:2026:67:0921701b": {
-      "first_seen": "2026-08-16T04:51:08.768Z",
-      "hash": "ecdeb7f98ff8ae905eaac0fe9d3a82c0adad2aa2971584158749ec380162433e",
-      "key_hashes": {
-       "biuro": "141cd13b595d",
-       "data_do": "75ea2ad87bd2",
-       "data_od": "edbd41715ec5",
-       "komentarz": "38e89c9f0b03",
-       "numer": "d3742a15e921",
-       "obszary": "972da25cef0a",
-       "opublikowano": "7fceb46963e3",
-       "prawdopodobienstwo": "c05204d076c5",
-       "przebieg": "0b88115561b1",
-       "stopień": "6b54ef0f2b5a",
-       "zdarzenie": "d2c8f600f6dc"
-      },
-      "changes": 0,
-      "published": "2026-07-04T09:48:43.000Z",
-      "valid_to": null,
-      "msg_type": null,
-      "event": "Susza hydrologiczna",
-      "level": "-1",
-      "n_areas": 1,
-      "last_seen": "2026-12-16T07:41:40.150Z",
-      "gone_at": "2026-12-16T18:27:20.322Z"
-     },
      "hydro:2026:252:842c32a7": {
       "first_seen": "2026-12-07T09:05:26.691Z",
       "hash": "187d3108c32ba3d8662986117495baa29a5b77df9b800e3f5ac8b704410ea706",
@@ -1946,7 +1892,7 @@
       "gone_at": "2026-12-30T08:43:50.996Z"
      }
     },
-    "last_poll_t": "2026-12-30T16:38:51.888Z"
+    "last_poll_t": "2026-12-30T22:31:22.893Z"
    },
    "last_feed_hash": "440ba3a9c97abc9f197751e291a974b6b256c4ef523b40c07365e14f5c886516",
    "schema": {
@@ -1984,7 +1930,7 @@
      ]
     }
    },
-   "last_success": "2026-12-30T16:38:51.888Z",
+   "last_success": "2026-12-30T22:31:22.893Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-30",
    "last_fail_body_hash": null,
@@ -1997,7 +1943,7 @@
     "active": {
      "Sk20261230110552871": {
       "first_seen": "2026-12-30T16:38:52.055Z",
-      "hash": "f104f5991093bf51ae9c2202130ab3f8ff365d4adf0a70ac2f06c33ac360f47e",
+      "hash": "321beeec40d1a6f094a6b4bc0757850190a6406ca4fc4204ef9a964f05df0083",
       "key_hashes": {
        "Comments": "4a73b4378094",
        "Content": "458c51d2e473",
@@ -2014,12 +1960,12 @@
        "Probability": "b4944c6ff08d",
        "Rcb": "5feceb66ffc8",
        "ReleaseDateTime": "0625b4617c88",
-       "SMS": "781e3c58cf0c",
+       "SMS": "8fd8e858ee7b",
        "ValidFrom": "03afd1a8a8ba",
        "ValidTo": "644aba551df1",
        "_teryt": "ffe98611d51f"
       },
-      "changes": 0,
+      "changes": 1,
       "published": "2026-12-30T11:05:00.000Z",
       "valid_to": "2026-12-31T10:00:00.000Z",
       "msg_type": null,
@@ -2058,77 +2004,41 @@
       "event": "SW:Silny wiatr",
       "level": "1",
       "n_areas": 4
+     },
+     "Sk20261230193304816": {
+      "first_seen": "2026-12-30T22:31:23.101Z",
+      "hash": "7ea33714f30a2828440f0145ac365a09f223f6aab2c6d97ce72e0fa68cc24543",
+      "key_hashes": {
+       "Comments": "4a73b4378094",
+       "Content": "cea3e72af745",
+       "EnComments": "45f1160f7272",
+       "EnContent": "e93d9d0279a4",
+       "EnPhenomenonName": "dd9376437ff1",
+       "Level": "391552c099c1",
+       "LxReleaseDateTime": "3c1a340c4643",
+       "LxValidFrom": "51e2d72bffdc",
+       "LxValidTo": "acb5d68c9839",
+       "Name2": "f624642a0e44",
+       "PhenomenonCode": "81ef3a25ccb6",
+       "PhenomenonName": "99264e1739e3",
+       "Probability": "48449a14a4ff",
+       "Rcb": "5feceb66ffc8",
+       "ReleaseDateTime": "0fd6d8b63036",
+       "SMS": "3ffcd3e706ab",
+       "ValidFrom": "60bb290c2e5c",
+       "ValidTo": "d43bdf79ab07",
+       "_teryt": "d2a0858eb3bd"
+      },
+      "changes": 0,
+      "published": "2026-12-30T19:33:00.000Z",
+      "valid_to": "2027-01-01T06:00:00.000Z",
+      "msg_type": null,
+      "event": "ID:Intensywne opady deszczu",
+      "level": "1",
+      "n_areas": 2
      }
     },
     "gone": {
-     "Sk20261215094346767": {
-      "first_seen": "2026-12-15T16:04:35.106Z",
-      "hash": "9343c4eb4ad96c672210cd5f75de3cdd9ae3c54e93a496984c6c80ec9995f792",
-      "key_hashes": {
-       "Comments": "4a73b4378094",
-       "Content": "157971753ac4",
-       "EnComments": "45f1160f7272",
-       "EnContent": "f07446fc735f",
-       "EnPhenomenonName": "ab9d554c87f8",
-       "Level": "cc11310c456c",
-       "LxReleaseDateTime": "60a5ebcfb05d",
-       "LxValidFrom": "39a9160b347f",
-       "LxValidTo": "3073a26a3b28",
-       "Name2": "f624642a0e44",
-       "PhenomenonCode": "a621218ecd2e",
-       "PhenomenonName": "e5d45733d3b1",
-       "Probability": "69f59c273b6e",
-       "Rcb": "5feceb66ffc8",
-       "ReleaseDateTime": "df223778e682",
-       "SMS": "de7e5c539c2d",
-       "ValidFrom": "e54e97bd16ab",
-       "ValidTo": "6a75ec45b9dc",
-       "_teryt": "d6774f48d951"
-      },
-      "changes": 1,
-      "published": "2026-12-15T09:43:00.000Z",
-      "valid_to": "2026-12-16T14:00:00.000Z",
-      "msg_type": null,
-      "event": "OM:Opady marznące",
-      "level": "2",
-      "n_areas": 5,
-      "last_seen": "2026-12-16T07:41:40.408Z",
-      "gone_at": "2026-12-16T18:27:20.643Z"
-     },
-     "Sk20261215094351218": {
-      "first_seen": "2026-12-15T16:04:35.106Z",
-      "hash": "5810ee863a11e60d3eb6d287563f1c2232afcdc34e2a45729b59a08903a51a6a",
-      "key_hashes": {
-       "Comments": "ddababa691dc",
-       "Content": "fc886667d937",
-       "EnComments": "bcda93c5b0ca",
-       "EnContent": "ea167ab340f8",
-       "EnPhenomenonName": "ab9d554c87f8",
-       "Level": "cc11310c456c",
-       "LxReleaseDateTime": "60a5ebcfb05d",
-       "LxValidFrom": "e2bb924c9c44",
-       "LxValidTo": "b79afe7dd630",
-       "Name2": "f624642a0e44",
-       "PhenomenonCode": "a621218ecd2e",
-       "PhenomenonName": "e5d45733d3b1",
-       "Probability": "69f59c273b6e",
-       "Rcb": "5feceb66ffc8",
-       "ReleaseDateTime": "df223778e682",
-       "SMS": "ff2de9dce477",
-       "ValidFrom": "26fd6a8ac74a",
-       "ValidTo": "6888f095f851",
-       "_teryt": "22632b74d61f"
-      },
-      "changes": 0,
-      "published": "2026-12-15T09:43:00.000Z",
-      "valid_to": "2026-12-16T17:00:00.000Z",
-      "msg_type": null,
-      "event": "OM:Opady marznące",
-      "level": "2",
-      "n_areas": 3,
-      "last_seen": "2026-12-16T07:41:40.408Z",
-      "gone_at": "2026-12-16T18:27:20.643Z"
-     },
      "Sk20261216163555387": {
       "first_seen": "2026-12-16T18:27:20.643Z",
       "hash": "5f861f91966be22149ddf9789adff78e4bd38b0f4c8529d3ace16a8680267031",
@@ -3150,9 +3060,9 @@
       "gone_at": "2026-12-29T20:44:21.544Z"
      }
     },
-    "last_poll_t": "2026-12-30T16:38:52.055Z"
+    "last_poll_t": "2026-12-30T22:31:23.101Z"
    },
-   "last_feed_hash": "0ccb531159cf0958a6cf4bb47b41cd1f886ced5c0f8979f911b6bc082d8f15ed",
+   "last_feed_hash": "cce964a1f05449f74526b30b53d239060ac48a758e5a150d6cfc87ffe9ff3c66",
    "schema": {
     "hash": "bb5b461dfb5ef0630ed9274378148858418949bf647e0a3216012db0f07ce8eb",
     "seen": {
@@ -3210,12 +3120,12 @@
      ]
     }
    },
-   "last_success": "2026-12-30T16:38:52.055Z",
+   "last_success": "2026-12-30T22:31:23.101Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-30",
    "last_fail_body_hash": null,
-   "last_snapshot_t": "2026-12-30T16:38:52.055Z",
-   "n_items": 2,
+   "last_snapshot_t": "2026-12-30T22:31:23.101Z",
+   "n_items": 3,
    "zero_since": null
   },
   "meteoalarm-json": {
@@ -5995,6 +5905,50 @@
       "valid_to": "2026-12-31T10:00:00.000Z",
       "msg_type": "Alert",
       "event": "Yellow Wind warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261230193304816.PL1821": {
+      "first_seen": "2026-12-30T22:31:23.824Z",
+      "hash": "df62d506cf171874c3ae641e0e855b459afb5b05f32a482f5f098d5e56951c0f",
+      "key_hashes": {
+       "identifier": "5a1e8d891d43",
+       "incidents": "e177b5907768",
+       "info": "3384cc090164",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "3c1a340c4643",
+       "status": "516a5bec7439",
+       "uuid": "e2432af44662"
+      },
+      "changes": 0,
+      "published": "2026-12-30T19:33:00.000Z",
+      "valid_to": "2027-01-01T06:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Rain warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261230193304816.PL1801": {
+      "first_seen": "2026-12-30T22:31:23.824Z",
+      "hash": "b031bc96b313c5b61e5889def1b6ecca356f41d9dc16fdf8768c202242968fbe",
+      "key_hashes": {
+       "identifier": "ed3b918b0aa3",
+       "incidents": "e177b5907768",
+       "info": "0cdec0f800fe",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "3c1a340c4643",
+       "status": "516a5bec7439",
+       "uuid": "05a0b56d6617"
+      },
+      "changes": 0,
+      "published": "2026-12-30T19:33:00.000Z",
+      "valid_to": "2027-01-01T06:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Rain warning",
       "level": "2; yellow; Moderate",
       "n_areas": 1
      }
@@ -41642,9 +41596,9 @@
       "gone_at": "2026-12-30T01:42:12.616Z"
      }
     },
-    "last_poll_t": "2026-12-30T16:38:53.199Z"
+    "last_poll_t": "2026-12-30T22:31:23.824Z"
    },
-   "last_feed_hash": "b23e907c449ceaf4bef2cc67653b85336ed885a5b045d8e29d79e55e9e7d22a4",
+   "last_feed_hash": "8a812bd37a11d3b79171718bd5193f508d4646b4cb9598918659eea4891d0f6b",
    "schema": {
     "hash": "30af7b8008a1f6d76138d3a627845612cbfe8104a6140d88eecc8b1181decf2b",
     "seen": {
@@ -41728,11 +41682,11 @@
      ]
     }
    },
-   "last_success": "2026-12-30T16:38:53.199Z",
+   "last_success": "2026-12-30T22:31:23.824Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-30",
    "last_fail_body_hash": null,
-   "n_items": 126,
+   "n_items": 128,
    "zero_since": null,
    "last_snapshot_t": "2026-12-30T16:38:53.199Z"
   },
@@ -42536,6 +42490,70 @@
       "valid_to": "2026-12-31T10:00:00.000Z",
       "msg_type": "Alert",
       "event": "Yellow Wind warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261230193304816.PL1801": {
+      "first_seen": "2026-12-30T22:31:26.071Z",
+      "hash": "0603d21bdc56680162bf4c3d7c4713fd7690763057646e33b8512f8be29aaf19",
+      "key_hashes": {
+       "areaDesc": "db2e904d16ef",
+       "cap_link": "8e45ca190b10",
+       "certainty": "a93a3a106e9b",
+       "effective": "ccd2263c419b",
+       "entry_xml_hash": "dc00cee5b5c1",
+       "event": "38d03b84a004",
+       "expires": "8cbc29708c08",
+       "geocodes": "b22f974cab32",
+       "identifier": "ed3b918b0aa3",
+       "message_type": "e177b5907768",
+       "onset": "c13dbb9fe10f",
+       "published": "0f0af0141945",
+       "scope": "ff2e96a9a685",
+       "sent": "ccd2263c419b",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "f940359d0502",
+       "updated": "0f0af0141945",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-30T19:33:00.000Z",
+      "valid_to": "2027-01-01T06:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Rain warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.Sk20261230193304816.PL1821": {
+      "first_seen": "2026-12-30T22:31:26.071Z",
+      "hash": "9a41741aae09ad2c5bcd5135049d957833fcddc71a8f22eca8ff00170bf0112b",
+      "key_hashes": {
+       "areaDesc": "8d78b6efa327",
+       "cap_link": "c2d06595a92a",
+       "certainty": "a93a3a106e9b",
+       "effective": "ccd2263c419b",
+       "entry_xml_hash": "e07daebb0302",
+       "event": "38d03b84a004",
+       "expires": "8cbc29708c08",
+       "geocodes": "56a9fede33fa",
+       "identifier": "5a1e8d891d43",
+       "message_type": "e177b5907768",
+       "onset": "c13dbb9fe10f",
+       "published": "0f0af0141945",
+       "scope": "ff2e96a9a685",
+       "sent": "ccd2263c419b",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "364f3d19af5b",
+       "updated": "0f0af0141945",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-30T19:33:00.000Z",
+      "valid_to": "2027-01-01T06:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Rain warning",
       "level": null,
       "n_areas": 1
      }
@@ -78004,9 +78022,9 @@
       "gone_at": "2026-12-30T01:42:14.401Z"
      }
     },
-    "last_poll_t": "2026-12-30T16:38:55.712Z"
+    "last_poll_t": "2026-12-30T22:31:26.071Z"
    },
-   "last_feed_hash": "ba06c5de814fe300bec537e57f0a0af09f2b86bc23e55f66ba347edcd85aa999",
+   "last_feed_hash": "61051b1f4af76324c81d1ab8caa8a88d2ed6c6c32d75f82ed373c7bc02ba19b8",
    "schema": {
     "hash": "b016417e7714dec7d2424de8362607abe242fa37e56cd0238a67ef494b2559da",
     "seen": {
@@ -78086,11 +78104,11 @@
      ]
     }
    },
-   "last_success": "2026-12-30T16:38:55.712Z",
+   "last_success": "2026-12-30T22:31:26.071Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-30",
    "last_fail_body_hash": null,
-   "n_items": 25,
+   "n_items": 27,
    "zero_since": null,
    "last_snapshot_t": "2026-12-30T16:38:55.712Z"
   }
