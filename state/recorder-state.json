@@ -756,7 +756,7 @@
       "gone_at": "2026-12-31T10:45:50.843Z"
      }
     },
-    "last_poll_t": "2026-12-31T18:17:01.006Z"
+    "last_poll_t": "2026-12-31T23:45:37.482Z"
    },
    "last_feed_hash": "c3b331f95317375fb94b1dc72d1436120de7f45ef3ebaff2ab52edcbda20c43a",
    "schema": {
@@ -794,7 +794,7 @@
      ]
     }
    },
-   "last_success": "2026-12-31T18:17:01.006Z",
+   "last_success": "2026-12-31T23:45:37.482Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-31",
    "last_fail_body_hash": null,
@@ -900,6 +900,30 @@
       "event": "Wezbranie z przekroczeniem stanów ostrzegawczych",
       "level": "2",
       "n_areas": 1
+     },
+     "hydro:2026:271:842c32a7": {
+      "first_seen": "2026-12-31T23:45:38.484Z",
+      "hash": "c432384d035c0b2f3243ed4ce17907cbdbde8d13de28ff97d05db55b33cad5ab",
+      "key_hashes": {
+       "biuro": "d53c646cb7ab",
+       "data_do": "8b221b3445a1",
+       "data_od": "871bb010fa62",
+       "komentarz": "0a840b17d2b5",
+       "numer": "6565aeafdac5",
+       "obszary": "526ceaf7e9f5",
+       "opublikowano": "762c10d654c1",
+       "prawdopodobienstwo": "c05204d076c5",
+       "przebieg": "671cd137baeb",
+       "stopień": "cc11310c456c",
+       "zdarzenie": "8edbe8ffc4e0"
+      },
+      "changes": 0,
+      "published": "2026-12-31T21:40:01.000Z",
+      "valid_to": "2027-01-01T08:30:00.000Z",
+      "msg_type": null,
+      "event": "Wezbranie z przekroczeniem stanów ostrzegawczych",
+      "level": "2",
+      "n_areas": 14
      }
     },
     "gone": {
@@ -1736,9 +1760,9 @@
       "gone_at": "2026-12-31T10:45:51.671Z"
      }
     },
-    "last_poll_t": "2026-12-31T18:17:02.029Z"
+    "last_poll_t": "2026-12-31T23:45:38.484Z"
    },
-   "last_feed_hash": "06522b385d7342073f4885450bbfd0fb552f53e219a820b9ab18126cfb8aa432",
+   "last_feed_hash": "0bfe26c441f73736442c7db8e4b386dd60b6f0df435895d74d600b345da168e9",
    "schema": {
     "hash": "815e7689dc98ae139e3b7fdcbe97d9bbe6e452d4b3e0fa76aec400808e79b532",
     "seen": {
@@ -1774,13 +1798,13 @@
      ]
     }
    },
-   "last_success": "2026-12-31T18:17:02.029Z",
+   "last_success": "2026-12-31T23:45:38.484Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-31",
    "last_fail_body_hash": null,
-   "n_items": 4,
+   "n_items": 5,
    "zero_since": null,
-   "last_snapshot_t": "2026-12-31T18:17:02.029Z"
+   "last_snapshot_t": "2026-12-31T23:45:38.484Z"
   },
   "imgw-osmet": {
    "ledger": {
@@ -2770,7 +2794,7 @@
       "gone_at": "2026-12-31T10:45:51.794Z"
      }
     },
-    "last_poll_t": "2026-12-31T18:17:02.192Z"
+    "last_poll_t": "2026-12-31T23:45:38.630Z"
    },
    "last_feed_hash": "6cd78725a24bb19db8fd45c6dab6bcc5a63047ce0bc06c1457b7b6b17b85794d",
    "schema": {
@@ -2830,7 +2854,7 @@
      ]
     }
    },
-   "last_success": "2026-12-31T18:17:02.192Z",
+   "last_success": "2026-12-31T23:45:38.630Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-31",
    "last_fail_body_hash": null,
@@ -4733,6 +4757,28 @@
       "changes": 0,
       "published": "2026-12-31T18:10:06.000Z",
       "valid_to": "2026-12-31T21:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Wind warning",
+      "level": "2; yellow; Moderate",
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.261231192939.PL804_01771": {
+      "first_seen": "2026-12-31T23:45:39.342Z",
+      "hash": "006a4f50ac5628cdb3c452558dc7177d9e4af04f8b4c437ca0a866863279b158",
+      "key_hashes": {
+       "identifier": "1b9d21748a8b",
+       "incidents": "e177b5907768",
+       "info": "6fc0ce764e3f",
+       "msgType": "e177b5907768",
+       "scope": "ff2e96a9a685",
+       "sender": "3bb2238993e1",
+       "sent": "d9d3abe0ba0b",
+       "status": "516a5bec7439",
+       "uuid": "56a2549605cf"
+      },
+      "changes": 0,
+      "published": "2026-12-31T19:29:39.000Z",
+      "valid_to": "2027-01-01T11:00:00.000Z",
       "msg_type": "Alert",
       "event": "Yellow Wind warning",
       "level": "2; yellow; Moderate",
@@ -34406,9 +34452,9 @@
       "gone_at": "2026-12-31T03:04:33.616Z"
      }
     },
-    "last_poll_t": "2026-12-31T18:17:02.924Z"
+    "last_poll_t": "2026-12-31T23:45:39.342Z"
    },
-   "last_feed_hash": "76174ea52cffc3fb4bb83d65b331c6fc2c77cb9e2475218c1a9e4bf3b938133a",
+   "last_feed_hash": "a009d63ff3a63caa2a5ceb5520687e311c77aea42d304441686dbfc5c2b08bb2",
    "schema": {
     "hash": "30af7b8008a1f6d76138d3a627845612cbfe8104a6140d88eecc8b1181decf2b",
     "seen": {
@@ -34492,177 +34538,17 @@
      ]
     }
    },
-   "last_success": "2026-12-31T18:17:02.924Z",
+   "last_success": "2026-12-31T23:45:39.342Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-31",
    "last_fail_body_hash": null,
-   "n_items": 86,
+   "n_items": 87,
    "zero_since": null,
    "last_snapshot_t": "2026-12-31T18:17:02.924Z"
   },
   "meteoalarm-atom": {
    "ledger": {
     "active": {
-     "2.49.0.0.616.0.PL.261229172434.PL805_01471": {
-      "first_seen": "2026-12-29T20:44:24.380Z",
-      "hash": "d66df66d15314a89d2ab59b22d57d1967ca9cff28f850d12847efd6fe20d9cce",
-      "key_hashes": {
-       "areaDesc": "a6d606013262",
-       "cap_link": "b061389576cb",
-       "certainty": "a93a3a106e9b",
-       "effective": "93ecef3c213d",
-       "entry_xml_hash": "1637be48c7cc",
-       "event": "49497168687d",
-       "expires": "82857eaafca7",
-       "geocodes": "adea2fee6000",
-       "identifier": "62bf8b3d809d",
-       "message_type": "e177b5907768",
-       "onset": "c6f79ad281b7",
-       "published": "ba1162b62548",
-       "scope": "ff2e96a9a685",
-       "sent": "d8df76f964cf",
-       "severity": "64b223fce89a",
-       "status": "516a5bec7439",
-       "title": "fe23691756cf",
-       "updated": "ba1162b62548",
-       "urgency": "8bb56d632ef7"
-      },
-      "changes": 0,
-      "published": "2026-12-29T17:24:34.000Z",
-      "valid_to": "2026-12-30T00:00:00.000Z",
-      "msg_type": "Alert",
-      "event": "Orange Wind warning",
-      "level": null,
-      "n_areas": 1
-     },
-     "2.49.0.0.616.0.PL.261229171120.PL803_01841": {
-      "first_seen": "2026-12-29T20:44:24.380Z",
-      "hash": "84003d14c7b8bc2e7cfa5826553112b0dc72956cf752a30b12355cae16f934cf",
-      "key_hashes": {
-       "areaDesc": "7ed0d7a1ebf4",
-       "cap_link": "4f82c8f3f054",
-       "certainty": "a93a3a106e9b",
-       "effective": "6f3c5dde88b0",
-       "entry_xml_hash": "30fcda1db72d",
-       "event": "49497168687d",
-       "expires": "1ee9a48523d7",
-       "geocodes": "e50fbe4f4b07",
-       "identifier": "7f0d41db12ab",
-       "message_type": "e177b5907768",
-       "onset": "c6f79ad281b7",
-       "published": "dbc6268237f2",
-       "scope": "ff2e96a9a685",
-       "sent": "b739aef1f041",
-       "severity": "64b223fce89a",
-       "status": "516a5bec7439",
-       "title": "61f4cab18cf4",
-       "updated": "dbc6268237f2",
-       "urgency": "8bb56d632ef7"
-      },
-      "changes": 0,
-      "published": "2026-12-29T17:11:20.000Z",
-      "valid_to": "2026-12-30T06:00:00.000Z",
-      "msg_type": "Alert",
-      "event": "Orange Wind warning",
-      "level": null,
-      "n_areas": 1
-     },
-     "2.49.0.0.616.0.PL.261229142600.PL804_01761": {
-      "first_seen": "2026-12-29T20:44:24.380Z",
-      "hash": "7cc0545390a61d58a71919d8b36aec333fa286a6386fe21e6c7d84e4896807f9",
-      "key_hashes": {
-       "areaDesc": "f3a1c0d5e207",
-       "cap_link": "552cf4b712ab",
-       "certainty": "a93a3a106e9b",
-       "effective": "34d45753107f",
-       "entry_xml_hash": "6c491efbfab1",
-       "event": "49497168687d",
-       "expires": "1996ecd1a128",
-       "geocodes": "6c7ca984a58b",
-       "identifier": "9c84e076dc96",
-       "message_type": "e177b5907768",
-       "onset": "c34f448e9598",
-       "published": "e1847de55777",
-       "scope": "ff2e96a9a685",
-       "sent": "bcc0905a226e",
-       "severity": "64b223fce89a",
-       "status": "516a5bec7439",
-       "title": "1e85286be29a",
-       "updated": "e1847de55777",
-       "urgency": "8bb56d632ef7"
-      },
-      "changes": 0,
-      "published": "2026-12-29T14:26:00.000Z",
-      "valid_to": "2026-12-30T12:00:00.000Z",
-      "msg_type": "Alert",
-      "event": "Orange Wind warning",
-      "level": null,
-      "n_areas": 1
-     },
-     "2.49.0.0.616.0.PL.261229213859.PL805_01481": {
-      "first_seen": "2026-12-30T01:42:14.401Z",
-      "hash": "cc382ebc08a5c7ffecb9c3bded64ee6274978bf4f48d3ac4bf1cf09b8b1b1c77",
-      "key_hashes": {
-       "areaDesc": "a6d606013262",
-       "cap_link": "b56872d5b7f4",
-       "certainty": "a93a3a106e9b",
-       "effective": "faad1e432eaa",
-       "entry_xml_hash": "6a3ff40f1b4e",
-       "event": "0b769654efcd",
-       "expires": "2f11c796da1c",
-       "geocodes": "adea2fee6000",
-       "identifier": "6024477c3b43",
-       "message_type": "e177b5907768",
-       "onset": "82857eaafca7",
-       "published": "b8964a0e9f4a",
-       "scope": "ff2e96a9a685",
-       "sent": "8151db40760e",
-       "severity": "3f41c1ae844e",
-       "status": "516a5bec7439",
-       "title": "00f5b6864283",
-       "updated": "b8964a0e9f4a",
-       "urgency": "8bb56d632ef7"
-      },
-      "changes": 0,
-      "published": "2026-12-29T21:38:59.000Z",
-      "valid_to": "2026-12-30T08:00:00.000Z",
-      "msg_type": "Alert",
-      "event": "Yellow Wind warning",
-      "level": null,
-      "n_areas": 1
-     },
-     "2.49.0.0.616.0.PL.261230051516.PL803_01851": {
-      "first_seen": "2026-12-30T08:43:54.222Z",
-      "hash": "d031868da6286a86a529360e6c3ac654376a439e55758382f1e394342df9ea64",
-      "key_hashes": {
-       "areaDesc": "7ed0d7a1ebf4",
-       "cap_link": "e78fc699abf8",
-       "certainty": "a93a3a106e9b",
-       "effective": "22784ecaceff",
-       "entry_xml_hash": "8750d188901b",
-       "event": "0b769654efcd",
-       "expires": "4823c6961cfb",
-       "geocodes": "e50fbe4f4b07",
-       "identifier": "06ef58d5f03d",
-       "message_type": "e177b5907768",
-       "onset": "1ee9a48523d7",
-       "published": "59a79cd8978f",
-       "scope": "ff2e96a9a685",
-       "sent": "0fe99a3cd074",
-       "severity": "3f41c1ae844e",
-       "status": "516a5bec7439",
-       "title": "e9cf3a2fa6d8",
-       "updated": "59a79cd8978f",
-       "urgency": "8bb56d632ef7"
-      },
-      "changes": 0,
-      "published": "2026-12-30T05:15:16.000Z",
-      "valid_to": "2026-12-30T10:00:00.000Z",
-      "msg_type": "Alert",
-      "event": "Yellow Wind warning",
-      "level": null,
-      "n_areas": 1
-     },
      "2.49.0.0.616.0.PL.Sk20261230110625119.PL2461": {
       "first_seen": "2026-12-30T16:38:55.712Z",
       "hash": "8ef87bff1fdc36f9b96dd148fcdc0ad12c19cc4c55cf151b44cc833b242e83d9",
@@ -35266,6 +35152,38 @@
       "changes": 0,
       "published": "2026-12-31T10:58:00.000Z",
       "valid_to": "2027-01-01T00:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Wind warning",
+      "level": null,
+      "n_areas": 1
+     },
+     "2.49.0.0.616.0.PL.261231192939.PL804_01771": {
+      "first_seen": "2026-12-31T23:45:40.778Z",
+      "hash": "90f2bf29361ddc829a2d1f728417ab4404196ac61e972f9db55b511872d40a28",
+      "key_hashes": {
+       "areaDesc": "f3a1c0d5e207",
+       "cap_link": "9a00ae8a8703",
+       "certainty": "a93a3a106e9b",
+       "effective": "9653daafac04",
+       "entry_xml_hash": "bb69f81f1605",
+       "event": "0b769654efcd",
+       "expires": "6d1511b4263b",
+       "geocodes": "6c7ca984a58b",
+       "identifier": "1b9d21748a8b",
+       "message_type": "e177b5907768",
+       "onset": "8097b84d679f",
+       "published": "489c0ebd2b45",
+       "scope": "ff2e96a9a685",
+       "sent": "ef1b1e281866",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "1fefce0d216e",
+       "updated": "489c0ebd2b45",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-31T19:29:39.000Z",
+      "valid_to": "2027-01-01T11:00:00.000Z",
       "msg_type": "Alert",
       "event": "Yellow Wind warning",
       "level": null,
@@ -63390,11 +63308,181 @@
       "n_areas": 1,
       "last_seen": "2026-12-30T22:31:26.071Z",
       "gone_at": "2026-12-31T03:04:35.361Z"
+     },
+     "2.49.0.0.616.0.PL.261229172434.PL805_01471": {
+      "first_seen": "2026-12-29T20:44:24.380Z",
+      "hash": "d66df66d15314a89d2ab59b22d57d1967ca9cff28f850d12847efd6fe20d9cce",
+      "key_hashes": {
+       "areaDesc": "a6d606013262",
+       "cap_link": "b061389576cb",
+       "certainty": "a93a3a106e9b",
+       "effective": "93ecef3c213d",
+       "entry_xml_hash": "1637be48c7cc",
+       "event": "49497168687d",
+       "expires": "82857eaafca7",
+       "geocodes": "adea2fee6000",
+       "identifier": "62bf8b3d809d",
+       "message_type": "e177b5907768",
+       "onset": "c6f79ad281b7",
+       "published": "ba1162b62548",
+       "scope": "ff2e96a9a685",
+       "sent": "d8df76f964cf",
+       "severity": "64b223fce89a",
+       "status": "516a5bec7439",
+       "title": "fe23691756cf",
+       "updated": "ba1162b62548",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-29T17:24:34.000Z",
+      "valid_to": "2026-12-30T00:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Orange Wind warning",
+      "level": null,
+      "n_areas": 1,
+      "last_seen": "2026-12-31T18:17:04.766Z",
+      "gone_at": "2026-12-31T23:45:40.778Z"
+     },
+     "2.49.0.0.616.0.PL.261229171120.PL803_01841": {
+      "first_seen": "2026-12-29T20:44:24.380Z",
+      "hash": "84003d14c7b8bc2e7cfa5826553112b0dc72956cf752a30b12355cae16f934cf",
+      "key_hashes": {
+       "areaDesc": "7ed0d7a1ebf4",
+       "cap_link": "4f82c8f3f054",
+       "certainty": "a93a3a106e9b",
+       "effective": "6f3c5dde88b0",
+       "entry_xml_hash": "30fcda1db72d",
+       "event": "49497168687d",
+       "expires": "1ee9a48523d7",
+       "geocodes": "e50fbe4f4b07",
+       "identifier": "7f0d41db12ab",
+       "message_type": "e177b5907768",
+       "onset": "c6f79ad281b7",
+       "published": "dbc6268237f2",
+       "scope": "ff2e96a9a685",
+       "sent": "b739aef1f041",
+       "severity": "64b223fce89a",
+       "status": "516a5bec7439",
+       "title": "61f4cab18cf4",
+       "updated": "dbc6268237f2",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-29T17:11:20.000Z",
+      "valid_to": "2026-12-30T06:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Orange Wind warning",
+      "level": null,
+      "n_areas": 1,
+      "last_seen": "2026-12-31T18:17:04.766Z",
+      "gone_at": "2026-12-31T23:45:40.778Z"
+     },
+     "2.49.0.0.616.0.PL.261229142600.PL804_01761": {
+      "first_seen": "2026-12-29T20:44:24.380Z",
+      "hash": "7cc0545390a61d58a71919d8b36aec333fa286a6386fe21e6c7d84e4896807f9",
+      "key_hashes": {
+       "areaDesc": "f3a1c0d5e207",
+       "cap_link": "552cf4b712ab",
+       "certainty": "a93a3a106e9b",
+       "effective": "34d45753107f",
+       "entry_xml_hash": "6c491efbfab1",
+       "event": "49497168687d",
+       "expires": "1996ecd1a128",
+       "geocodes": "6c7ca984a58b",
+       "identifier": "9c84e076dc96",
+       "message_type": "e177b5907768",
+       "onset": "c34f448e9598",
+       "published": "e1847de55777",
+       "scope": "ff2e96a9a685",
+       "sent": "bcc0905a226e",
+       "severity": "64b223fce89a",
+       "status": "516a5bec7439",
+       "title": "1e85286be29a",
+       "updated": "e1847de55777",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-29T14:26:00.000Z",
+      "valid_to": "2026-12-30T12:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Orange Wind warning",
+      "level": null,
+      "n_areas": 1,
+      "last_seen": "2026-12-31T18:17:04.766Z",
+      "gone_at": "2026-12-31T23:45:40.778Z"
+     },
+     "2.49.0.0.616.0.PL.261229213859.PL805_01481": {
+      "first_seen": "2026-12-30T01:42:14.401Z",
+      "hash": "cc382ebc08a5c7ffecb9c3bded64ee6274978bf4f48d3ac4bf1cf09b8b1b1c77",
+      "key_hashes": {
+       "areaDesc": "a6d606013262",
+       "cap_link": "b56872d5b7f4",
+       "certainty": "a93a3a106e9b",
+       "effective": "faad1e432eaa",
+       "entry_xml_hash": "6a3ff40f1b4e",
+       "event": "0b769654efcd",
+       "expires": "2f11c796da1c",
+       "geocodes": "adea2fee6000",
+       "identifier": "6024477c3b43",
+       "message_type": "e177b5907768",
+       "onset": "82857eaafca7",
+       "published": "b8964a0e9f4a",
+       "scope": "ff2e96a9a685",
+       "sent": "8151db40760e",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "00f5b6864283",
+       "updated": "b8964a0e9f4a",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-29T21:38:59.000Z",
+      "valid_to": "2026-12-30T08:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Wind warning",
+      "level": null,
+      "n_areas": 1,
+      "last_seen": "2026-12-31T18:17:04.766Z",
+      "gone_at": "2026-12-31T23:45:40.778Z"
+     },
+     "2.49.0.0.616.0.PL.261230051516.PL803_01851": {
+      "first_seen": "2026-12-30T08:43:54.222Z",
+      "hash": "d031868da6286a86a529360e6c3ac654376a439e55758382f1e394342df9ea64",
+      "key_hashes": {
+       "areaDesc": "7ed0d7a1ebf4",
+       "cap_link": "e78fc699abf8",
+       "certainty": "a93a3a106e9b",
+       "effective": "22784ecaceff",
+       "entry_xml_hash": "8750d188901b",
+       "event": "0b769654efcd",
+       "expires": "4823c6961cfb",
+       "geocodes": "e50fbe4f4b07",
+       "identifier": "06ef58d5f03d",
+       "message_type": "e177b5907768",
+       "onset": "1ee9a48523d7",
+       "published": "59a79cd8978f",
+       "scope": "ff2e96a9a685",
+       "sent": "0fe99a3cd074",
+       "severity": "3f41c1ae844e",
+       "status": "516a5bec7439",
+       "title": "e9cf3a2fa6d8",
+       "updated": "59a79cd8978f",
+       "urgency": "8bb56d632ef7"
+      },
+      "changes": 0,
+      "published": "2026-12-30T05:15:16.000Z",
+      "valid_to": "2026-12-30T10:00:00.000Z",
+      "msg_type": "Alert",
+      "event": "Yellow Wind warning",
+      "level": null,
+      "n_areas": 1,
+      "last_seen": "2026-12-31T18:17:04.766Z",
+      "gone_at": "2026-12-31T23:45:40.778Z"
      }
     },
-    "last_poll_t": "2026-12-31T18:17:04.766Z"
+    "last_poll_t": "2026-12-31T23:45:40.778Z"
    },
-   "last_feed_hash": "13a1535320e8b651c92040ed508905aa51c136a0c6637517c1df8b347218c8c1",
+   "last_feed_hash": "2870e2aa48008f5702c4270bc819f7c773a03eeb7b77e0ae6addbafbfa7ff03b",
    "schema": {
     "hash": "b016417e7714dec7d2424de8362607abe242fa37e56cd0238a67ef494b2559da",
     "seen": {
@@ -63474,11 +63562,11 @@
      ]
     }
    },
-   "last_success": "2026-12-31T18:17:04.766Z",
+   "last_success": "2026-12-31T23:45:40.778Z",
    "consecutive_failures": 0,
    "last_snapshot_day": "2026-12-31",
    "last_fail_body_hash": null,
-   "n_items": 24,
+   "n_items": 20,
    "zero_since": null,
    "last_snapshot_t": "2026-12-31T18:17:04.766Z"
   }
